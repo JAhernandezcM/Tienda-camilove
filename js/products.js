@@ -6331,4 +6331,1077 @@ window.CAMILOVE_PRODUCTS = [
       }
     ]
   },
+  {
+    "id": 73,
+    "name": "Kit Azul Ácido Hialurónico Bioaqua (2 uds)",
+    "price": 29990,
+    "oldPrice": 50000,
+    "category": "Piel",
+    "image": "images/real/73.jpg",
+    "slug": 73,
+    "description": [
+      {
+        "type": "p",
+        "text": "Devuelve la hidratación profunda y la elasticidad natural a tu rostro con una rutina completa diseñada para revitalizar la piel desde el primer uso. El Kit Azul de Ácido Hialurónico Super Hydration Bioaqua reúne cinco pasos esenciales con fórmulas ligeras que retienen la humedad, suavizan líneas finas y dejan un acabado fresco y luminoso durante todo el día."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Kit Azul de Ácido Hialurónico Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación intensiva multinivel",
+        "text": "El ácido hialurónico retiene el agua en las capas de la piel para combatir la resequedad y la tirantez."
+      },
+      {
+        "type": "bullet",
+        "lead": "Efecto relleno y suavidad",
+        "text": "Ayuda a mejorar la elasticidad cutánea y a disimular primeras líneas de expresión por deshidratación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Rutina facial completa de 5 pasos",
+        "text": "Incluye limpiador facial, tónico hidratante, suero concentrado, crema nutritiva y mascarilla en velo."
+      },
+      {
+        "type": "bullet",
+        "lead": "Texturas ligeras de rápida absorción",
+        "text": "Hidrata profundamente sin dejar sensación grasosa ni obstruir los poros."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula suave para uso diario",
+        "text": "Apta para todo tipo de piel, especialmente pieles secas, apagadas o sensibles."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel seca, deshidratada o con sensación de tirantez"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas completas de cuidado facial de día y de noche"
+      },
+      {
+        "type": "p",
+        "text": "• Regalo especial para amantes del skincare"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: Kit completo de 5 productos"
+      },
+      {
+        "type": "p",
+        "text": "¡Transforma tu piel con hidratación real todos los días! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Set Protector Solar + Gel Bioaqua",
+    "price": 16000,
+    "category": "Piel",
+    "image": "images/real/74.jpg",
+    "slug": 74,
+    "description": [
+      {
+        "type": "p",
+        "text": "Combina hidratación refrescante y alta defensa contra el sol en un solo dúo práctico para tu rutina diaria. El Set Protector Solar SPF50+ y Gel Hidratante Bioaqua prepara tu rostro con un gel ligero que calma la piel y lo protege frente a los rayos solares sin dejar sensación pesada ni brillo excesivo."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Set Protector Solar y Gel Hidratante Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Doble cuidado en un solo set",
+        "text": "Hidrata profundamente con el gel facial y sella la protección con el bloqueador solar SPF 50+."
+      },
+      {
+        "type": "bullet",
+        "lead": "Protección eficaz UVA y UVB",
+        "text": "Ayuda a prevenir manchas solares, quemaduras y signos de envejecimiento prematuro."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura ultraligera y refrescante",
+        "text": "Ambos productos se absorben rápido sin dejar rastro blanco ni efecto graso."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ideal como paso previo al maquillaje",
+        "text": "Deja la piel lisa, suave y equilibrada durante toda la jornada."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula amable con la piel",
+        "text": "Apta para uso diario en todo tipo de rostro, incluso pieles mixtas o sensibles."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario antes de salir de casa o trabajar frente a pantallas"
+      },
+      {
+        "type": "p",
+        "text": "• Días soleados, caminatas y actividades al aire libre"
+      },
+      {
+        "type": "p",
+        "text": "• Quienes buscan una rutina rápida de dos pasos"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 1 Protector Solar SPF50+ + 1 Gel Hidratante Facial"
+      },
+      {
+        "type": "p",
+        "text": "¡Hidrata y protege tu rostro en dos simples pasos! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Protector Solar Centella SPF50+ Bioaqua",
+    "price": 15000,
+    "category": "Piel",
+    "image": "images/real/75.jpg",
+    "slug": 75,
+    "description": [
+      {
+        "type": "p",
+        "text": "Cuida y calma tu rostro bajo el sol con el poder reparador de la centella asiática. El Protector Solar Centella SPF50+ Bioaqua ofrece una barrera de amplio espectro contra la radiación solar mientras reduce rojeces, controla el brillo y mantiene la piel equilibrada y confortable."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Protector Solar Centella SPF50+ Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Alta protección SPF 50+",
+        "text": "Escudo diario contra rayos UVA y UVB que previene el fotoenvejecimiento y las manchas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Enriquecido con centella asiática",
+        "text": "Ayuda a calmar la piel irritada, sensible o propensa a imperfecciones."
+      },
+      {
+        "type": "bullet",
+        "lead": "Acabado ligero y sin brillo",
+        "text": "Se funde fácilmente sobre el rostro sin sensación pegajosa ni residuos blancos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Refuerza la barrera cutánea",
+        "text": "Mantiene la piel hidratada y protegida frente a la contaminación ambiental."
+      },
+      {
+        "type": "bullet",
+        "lead": "Tamaño práctico de 50 g",
+        "text": "Fácil de llevar en el bolso para reaplicar cada pocas horas."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel sensible, irritada o con enrojecimiento"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta a grasa que busca protección sin sensación pesada"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario en ciudad, oficina o exteriores"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 50 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Protección solar calmante para una piel sana y sin brillo! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Protector Solar Azul HA SPF50+ Bioaqua",
+    "price": 13000,
+    "category": "Piel",
+    "image": "images/real/76.png",
+    "slug": 76,
+    "description": [
+      {
+        "type": "p",
+        "text": "Mantén tu rostro protegido del sol e intensamente hidratado durante toda la jornada. El Protector Solar Azul de Ácido Hialurónico SPF50+ Bioaqua combina filtros solares de alta eficacia con una fórmula acuosa y refrescante que evita la resequedad causada por el calor y la exposición solar."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Protector Solar Azul Ácido Hialurónico Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Protección solar de amplio espectro SPF 50+",
+        "text": "Defiende tu piel frente a los rayos UVA y UVB en cada aplicación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Con ácido hialurónico hidratante",
+        "text": "Aporta humedad continua para evitar que la piel se reseque bajo el sol."
+      },
+      {
+        "type": "bullet",
+        "lead": "Absorción inmediata y tacto seco",
+        "text": "Su textura fluida no deja capa blanca ni sensación oleosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Compatible con el maquillaje",
+        "text": "No forma grumos ni altera el acabado de tu base o polvos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Presentación compacta de 50 g",
+        "text": "Cómodo para llevar en la cartera o mochila y reaplicar durante el día."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario en todo tipo de piel"
+      },
+      {
+        "type": "p",
+        "text": "• Piel normal a seca que necesita hidratación extra bajo el sol"
+      },
+      {
+        "type": "p",
+        "text": "• Climas cálidos, viajes y actividades cotidianas"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 50 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Cuida tu piel del sol mientras la mantienes fresca y jugosa! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Protector Solar Collagen 77ml Ushas",
+    "price": 24000,
+    "category": "Piel",
+    "image": "images/real/77.jpg",
+    "slug": 77,
+    "description": [
+      {
+        "type": "p",
+        "text": "Protege tu piel de los rayos solares mientras aportas firmeza y nutrición extra en cada aplicación. El Protector Solar Sunscreen Collagen SPF50+ de Ushas une una defensa solar de alto nivel con colágeno hidratante en un formato rendidor de 77 ml, pensado para quienes buscan cuidar su rostro todos los días sin quedarse cortos de producto."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Protector Solar Collagen SPF50+ Ushas?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Alta defensa SPF 50+",
+        "text": "Protege eficazmente contra la radiación UVA y UVB responsable de manchas y arrugas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Enriquecido con colágeno",
+        "text": "Ayuda a mejorar la elasticidad, firmeza y suavidad de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Formato grande de 77 ml",
+        "text": "Contiene mayor cantidad que los protectores tradicionales para durar mucho más tiempo."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura cremosa de fácil distribución",
+        "text": "Se absorbe de manera uniforme sin dejar aspecto blanquecino."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación y confort diario",
+        "text": "Mantiene el rostro suave y protegido frente a factores externos."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas diarias de protección solar y cuidado antiedad"
+      },
+      {
+        "type": "p",
+        "text": "• Personas que buscan un envase más grande y rendidor"
+      },
+      {
+        "type": "p",
+        "text": "• Exposición solar cotidiana, paseos y actividades al exterior"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 77 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Máxima protección y mayor contenido para cuidar tu piel cada día! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Suero Ácido Hialurónico 100ml Bioaqua",
+    "price": 18000,
+    "category": "Piel",
+    "image": "images/real/78.jpg",
+    "slug": 78,
+    "description": [
+      {
+        "type": "p",
+        "text": "Dale a tu piel una dosis diaria de hidratación profunda con un formato gigante que rinde por meses. El Suero Facial de Ácido Hialurónico 100ml Bioaqua penetra rápidamente para rellenar líneas finas, devolver la elasticidad y dejar un rostro suave, fresco y radiante desde la primera aplicación."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Suero Facial de Ácido Hialurónico 100ml Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Formato XL de 100 ml",
+        "text": "Más del triple de contenido que un gotero convencional para aplicar en rostro, cuello y escote."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación intensa y duradera",
+        "text": "Atrae y retiene la humedad natural de la piel durante todo el día."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suaviza líneas de expresión",
+        "text": "Mejora la firmeza y deja una textura más lisa y jugosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula ligera libre de grasa",
+        "text": "Se absorbe en segundos sin dejar sensación pegajosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Potencia el resto de tu rutina",
+        "text": "Prepara la piel para aprovechar mejor tu crema hidratante y protector solar."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Todo tipo de piel, especialmente deshidratada o apagada"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario en la mañana y en la noche"
+      },
+      {
+        "type": "p",
+        "text": "• Quienes buscan máximo rendimiento y economía en su rutina"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 100 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Hidratación profesional en tamaño gigante para tu piel! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Suero Facial de Arroz 30ml Rubyskin",
+    "price": 18000,
+    "category": "Piel",
+    "image": "images/real/79.jpg",
+    "slug": 79,
+    "description": [
+      {
+        "type": "p",
+        "text": "Consigue una piel luminosa, pareja y con textura de porcelana gracias al poder tradicional del extracto de arroz. El Suero Facial de Arroz 30ml de Rubyskin ayuda a unificar el tono, atenuar manchas leves y suavizar los poros, devolviendo a tu rostro un brillo natural y saludable."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Suero Facial de Arroz Rubyskin?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Efecto iluminador y tono uniforme",
+        "text": "El extracto de arroz ayuda a aclarar el aspecto opaco y mejorar manchas superficiales."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura aterciopelada",
+        "text": "Suaviza la superficie de la piel y minimiza la apariencia de poros abiertos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación equilibrada",
+        "text": "Nutre sin aportar grasa, dejando una sensación fresca y sedosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Rico en antioxidantes naturales",
+        "text": "Protege la piel del estrés diario y el envejecimiento prematuro."
+      },
+      {
+        "type": "bullet",
+        "lead": "Gotero dosificador de 30 ml",
+        "text": "Permite aplicar la cantidad exacta sin desperdiciar producto."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel apagada, cansada o con tono desigual"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas enfocadas en luminosidad y efecto piel de porcelana"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario antes de la crema hidratante"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 30 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Luce un rostro más luminoso, suave y uniforme cada mañana! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Suero Facial de Niacinamida Bioaqua",
+    "price": 16000,
+    "category": "Piel",
+    "image": "images/real/80.jpg",
+    "slug": 80,
+    "description": [
+      {
+        "type": "p",
+        "text": "Equilibra tu piel, reduce el aspecto de los poros y mejora la luminosidad con uno de los ingredientes favoritos de la cosmética moderna. El Suero Facial de Niacinamida Bioaqua controla el exceso de grasa, atenúa marcas de imperfecciones y fortalece la barrera protectora del rostro."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Suero Facial de Niacinamida Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Control de grasa y brillo",
+        "text": "Ayuda a regular la producción de sebo para mantener el rostro fresco y equilibrado."
+      },
+      {
+        "type": "bullet",
+        "lead": "Minimiza la apariencia de poros",
+        "text": "Mejora visiblemente la textura irregular de la piel con el uso constante."
+      },
+      {
+        "type": "bullet",
+        "lead": "Unifica el tono y atenúa marcas",
+        "text": "Contribuye a mejorar manchas leves y marcas dejadas por brotes."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fortalece la barrera cutánea",
+        "text": "Mantiene la piel hidratada y resistente frente a agresiones externas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula suave de rápida absorción",
+        "text": "Ligero y cómodo para combinar con otros productos de tu rutina diaria."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta a grasa o con poros dilatados"
+      },
+      {
+        "type": "p",
+        "text": "• Rostros con marcas de acné o tono irregular"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario de día y de noche"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 30 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Equilibra tu piel y presume una textura más lisa y uniforme! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Suero Naranja Vitamina C 30ml Bioaqua",
+    "price": 12000,
+    "category": "Piel",
+    "image": "images/real/81.jpg",
+    "slug": 81,
+    "description": [
+      {
+        "type": "p",
+        "text": "Recarga tu rostro de energía y luminosidad desde la primera gota. El Suero Facial Naranja Vitamina C 30ml Bioaqua combate los signos de fatiga, ayuda a emparejar el tono de la piel y aporta una potente defensa antioxidante para lucir un rostro fresco, joven y radiante."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Suero Facial Naranja Vitamina C Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Luminosidad instantánea",
+        "text": "Revitaliza la piel apagada y le devuelve su brillo natural y saludable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Acción antioxidante diaria",
+        "text": "Protege las células frente a los radicales libres, el sol y la contaminación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ayuda a reducir manchas leves",
+        "text": "Favorece un tono más parejo con el uso continuo."
+      },
+      {
+        "type": "bullet",
+        "lead": "Estimula la elasticidad",
+        "text": "Apoya la firmeza de la piel y previene líneas finas prematuras."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura fresca de rápida absorción",
+        "text": "Se integra sin esfuerzo en tu rutina matutina antes del protector solar."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel opaca, cansada o expuesta a la contaminación urbana"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas de mañana para potenciar la protección antioxidante"
+      },
+      {
+        "type": "p",
+        "text": "• Todo tipo de piel que busca mayor vitalidad"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 30 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Despierta el brillo natural de tu piel todos los días! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Jabón Espuma Cepillo 100ml Baby Powder (4 uds)",
+    "price": 18000,
+    "category": "Piel",
+    "image": "images/real/82.jpg",
+    "slug": 82,
+    "description": [
+      {
+        "type": "p",
+        "text": "Disfruta de una limpieza facial profunda, suave y relajante en cada lavado. El Jabón Espuma Cepillo 100ml Baby Powder cuenta con un práctico cabezal de cerdas de silicona suaves que masajean tu rostro mientras eliminan impurezas, grasa y restos de maquillaje sin irritar la piel."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Jabón Espuma Cepillo Baby Powder?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Cabezal con cepillo de silicona integrado",
+        "text": "Limpia dentro de los poros y realiza una exfoliación suave sin lastimar."
+      },
+      {
+        "type": "bullet",
+        "lead": "Espuma cremosa instantánea",
+        "text": "Se dispensa lista para aplicar, reduciendo la fricción sobre el rostro."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aroma suave y limpio",
+        "text": "Deja una sensación reconfortante de frescura después de cada uso."
+      },
+      {
+        "type": "bullet",
+        "lead": "Limpieza eficaz sin resecar",
+        "text": "Retira el exceso de sebo e impurezas manteniendo la hidratación natural."
+      },
+      {
+        "type": "bullet",
+        "lead": "Diseño práctico e higiénico",
+        "text": "Fácil de usar en la ducha o el lavamanos tanto de día como de noche."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Limpieza facial diaria en todo tipo de piel"
+      },
+      {
+        "type": "p",
+        "text": "• Remover impurezas acumuladas y exceso de grasa en zona T"
+      },
+      {
+        "type": "p",
+        "text": "• Quienes disfrutan una experiencia tipo spa en casa"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 100 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Limpia tus poros a profundidad con la suavidad que tu rostro merece! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Jabón Espuma Strawberry 120ml Iman of Noble (2 uds)",
+    "price": 18000,
+    "category": "Piel",
+    "image": "images/real/83.jpg",
+    "slug": 83,
+    "description": [
+      {
+        "type": "p",
+        "text": "Convierte tu limpieza diaria en el momento más dulce y divertido de tu rutina. El Jabón Espuma Strawberry Corazón 120ml de Iman of Noble combina una espuma rica en aminoácidos con un encantador dispensador en forma de corazón, limpiando suavemente tu rostro mientras deja la piel fresca, hidratada y con un delicado aroma a fresa."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Jabón Espuma Strawberry Corazón Iman of Noble?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula suave con aminoácidos",
+        "text": "Limpia profundamente el maquillaje ligero y la suciedad sin alterar el pH de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Dispensador en forma de corazón",
+        "text": "Crea una espuma densa y esponjosa al instante con un diseño único para tu tocador."
+      },
+      {
+        "type": "bullet",
+        "lead": "Extracto de fresa revitalizante",
+        "text": "Aporta frescura, suavidad y un aspecto luminoso tras el enjuague."
+      },
+      {
+        "type": "bullet",
+        "lead": "Cero sensación de tirantez",
+        "text": "Deja el rostro hidratado, flexible y cómodo después de lavar."
+      },
+      {
+        "type": "bullet",
+        "lead": "Tamaño generoso de 120 ml",
+        "text": "Rinde para decenas de aplicaciones diarias."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario en la mañana y en la noche"
+      },
+      {
+        "type": "p",
+        "text": "• Todo tipo de piel, incluida piel joven o delicada"
+      },
+      {
+        "type": "p",
+        "text": "• Regalo original para amantes del cuidado facial"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 120 ml"
+      },
+      {
+        "type": "p",
+        "text": "¡Dale a tu piel una limpieza suave, fresca y llena de encanto! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Jabón Facial Ácido Salicílico Bioaqua (4 uds)",
+    "price": 13000,
+    "category": "Piel",
+    "image": "images/real/84.jpg",
+    "slug": 84,
+    "description": [
+      {
+        "type": "p",
+        "text": "Purifica tus poros y mantén el brillo bajo control desde el primer paso de tu rutina. El Jabón Facial de Ácido Salicílico Bioaqua limpia a profundidad la piel mixta o grasa, ayudando a eliminar el exceso de sebo, prevenir puntos negros y reducir la aparición de imperfecciones sin resecar."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Jabón Facial Ácido Salicílico Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Limpieza profunda de poros",
+        "text": "El ácido salicílico disuelve la grasa acumulada y las células muertas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Controla el brillo y la oleosidad",
+        "text": "Deja un acabado limpio, fresco y equilibrado durante horas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ayuda a prevenir brotes",
+        "text": "Mantiene la piel libre de impurezas que obstruyen los poros."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula suave de uso cotidiano",
+        "text": "Limpia eficazmente sin dejar la piel acartonada ni irritada."
+      },
+      {
+        "type": "bullet",
+        "lead": "Base perfecta para tu tratamiento",
+        "text": "Prepara el rostro para absorber mejor tus sueros y cremas."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta, grasa o con tendencia al acné"
+      },
+      {
+        "type": "p",
+        "text": "• Rostros con puntos negros y poros visibles"
+      },
+      {
+        "type": "p",
+        "text": "• Limpieza facial de mañana y noche"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 100 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Mantén tu rostro limpio, fresco y libre de exceso de grasa cada día! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Contorno Ojos Ácido Hialurónico Bioaqua (3 uds)",
+    "price": 8000,
+    "category": "Piel",
+    "image": "images/real/85.jpg",
+    "slug": 85,
+    "description": [
+      {
+        "type": "p",
+        "text": "Devuelve la frescura y vitalidad a tu mirada desde la primera aplicación. El Contorno de Ojos Ácido Hialurónico Azul Bioaqua hidrata intensamente la piel delicada alrededor de los ojos, ayudando a descongestionar bolsas, suavizar líneas finas por resequedad y reducir el aspecto cansado."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Contorno de Ojos Ácido Hialurónico Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación específica para ojeras",
+        "text": "Aporta humedad profunda en la zona más fina y delicada del rostro."
+      },
+      {
+        "type": "bullet",
+        "lead": "Reduce signos de fatiga",
+        "text": "Ayuda a refrescar y revitalizar la mirada después de largas jornadas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suaviza líneas de expresión finas",
+        "text": "Rellena la piel deshidratada para un aspecto más liso y descansado."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura ligera de rápida absorción",
+        "text": "No deja sensación pesada ni irrita los ojos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aplicador preciso",
+        "text": "Permite dosificar la cantidad justa para aplicar con toques suaves."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Ojeras deshidratadas o mirada cansada"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario antes del maquillaje para evitar que el corrector se cuartee"
+      },
+      {
+        "type": "p",
+        "text": "• Todo tipo de piel y cualquier edad"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 20 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Despierta con una mirada más fresca, hidratada y luminosa! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Contorno Ojos Retinol Bioaqua (3 uds)",
+    "price": 8000,
+    "category": "Piel",
+    "image": "images/real/86.jpg",
+    "slug": 86,
+    "description": [
+      {
+        "type": "p",
+        "text": "Rejuvenece y reafirma la zona más expresiva de tu rostro con una fórmula diseñada para combatir los signos de la edad. El Contorno de Ojos Retinol Bioaqua ayuda a suavizar arrugas finas, mejorar la firmeza del párpado inferior y devolver elasticidad a la mirada."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Contorno de Ojos Retinol Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Acción antiedad focalizada",
+        "text": "El retinol estimula la renovación de la piel para atenuar patas de gallo y líneas finas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Mejora la firmeza y elasticidad",
+        "text": "Ayuda a tensar y fortalecer la piel delicada alrededor de los ojos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación nutritiva",
+        "text": "Mantiene la zona suave, flexible y protegida contra la resequedad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aspecto más joven y descansado",
+        "text": "Revitaliza la mirada y mejora la textura de la piel con el uso continuo."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula ligera y cómoda",
+        "text": "Se absorbe fácilmente sin dejar residuos grasos."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Primeras líneas de expresión y arrugas en el contorno de ojos"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas nocturnas de cuidado antiedad"
+      },
+      {
+        "type": "p",
+        "text": "• Pieles que buscan mayor firmeza y elasticidad en la mirada"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 20 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Cuida tu mirada y suaviza las líneas de expresión noche tras noche! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Parche Colágeno Labios Kakaziyan",
+    "price": 2500,
+    "category": "Piel",
+    "image": "images/real/87.jpg",
+    "slug": 87,
+    "description": [
+      {
+        "type": "p",
+        "text": "Consiente tus labios con una mascarilla de hidrogel llena de estilo y suavidad. El Parche de Colágeno para Labios Kuromi Kakaziyan hidrata profundamente, repara la resequedad y deja tus labios jugosos, lisos y listos para cualquier labial, todo acompañado de un adorable empaque coleccionable."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir el Parche Colágeno de Labios Kuromi?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación intensiva y reparación",
+        "text": "Suaviza labios secos o agrietados en pocos minutos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Enriquecido con colágeno",
+        "text": "Mejora la elasticidad y aporta un aspecto más voluminoso y saludable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrogel refrescante",
+        "text": "Se adhiere suavemente a los labios brindando una sensación calmante inmediata."
+      },
+      {
+        "type": "bullet",
+        "lead": "Prepara los labios para el maquillaje",
+        "text": "Deja una superficie lisa para que los labiales luzcan uniformes y sin grietas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Diseño atractivo de Kuromi",
+        "text": "Ideal para consentirte o incluir en detalles y regalos especiales."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Labios resecos por el clima, el sol o labiales mate"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas de autocuidado y tardes de spa en casa"
+      },
+      {
+        "type": "p",
+        "text": "• Regalo económico y original para fans de Kuromi"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 1 parche de hidrogel para labios"
+      },
+      {
+        "type": "p",
+        "text": "¡Luce unos labios suaves, hidratados y irresistibles en minutos! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Parche Colágeno Ojeras Azul Bioaqua (5 uds)",
+    "price": 2000,
+    "category": "Piel",
+    "image": "images/real/88.jpg",
+    "slug": 88,
+    "description": [
+      {
+        "type": "p",
+        "text": "Revitaliza tu mirada al instante después de una noche corta o un día agotador. Los Parches de Colágeno para Ojeras Azul HA Polypeptide Bioaqua combinan ácido hialurónico y polipéptidos en un gel refrescante que desinflama bolsas, hidrata profundamente y atenúa el aspecto cansado debajo de los ojos."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir los Parches de Colágeno Azul Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Efecto descongestionante inmediato",
+        "text": "Refresca la zona de las ojeras y ayuda a reducir la hinchazón matutina."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ácido hialurónico y polipéptidos",
+        "text": "Hidratan y fortalecen la piel fina para suavizar líneas de cansancio."
+      },
+      {
+        "type": "bullet",
+        "lead": "Textura de hidrogel adherente",
+        "text": "No se resbala mientras te arreglas, lees o descansas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Mirada luminosa en 15 minutos",
+        "text": "Deja el contorno de ojos más liso, descansado y radiante."
+      },
+      {
+        "type": "bullet",
+        "lead": "Sobre individual hermético",
+        "text": "Higiénico y práctico para llevar en el neceser o de viaje."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Ojeras cansadas, deshidratadas o con bolsas leves"
+      },
+      {
+        "type": "p",
+        "text": "• Usar antes del maquillaje en eventos o jornadas largas"
+      },
+      {
+        "type": "p",
+        "text": "• Sesiones rápidas de cuidado facial en casa"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 1 par de parches de hidrogel (2 unidades)"
+      },
+      {
+        "type": "p",
+        "text": "¡Recupera una mirada descansada y radiante en solo 15 minutos! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
 ];
