@@ -7404,4 +7404,314 @@ window.CAMILOVE_PRODUCTS = [
       }
     ]
   },
+  {
+    "id": 89,
+    "name": "Kit de Ácido Salicílico Bioaqua (2 uds)",
+    "price": 52000,
+    "category": "Piel",
+    "image": "images/real/89.jpg",
+    "slug": 89,
+    "description": [
+      {
+        "type": "p",
+        "text": "Kit Bioaqua con ácido salicílico, pensado para el cuidado de pieles con tendencia a imperfecciones. Ayuda a controlar el exceso de grasa y a mejorar la apariencia de la piel."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta, grasa o con tendencia a brotes"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas de limpieza y control de grasa"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 2 unidades. Marca: BIOAQUA."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Kit Facial Anti Acné Bioaqua",
+    "price": 30000,
+    "category": "Piel",
+    "image": "images/real/90.jpg",
+    "slug": 90,
+    "description": [
+      {
+        "type": "p",
+        "text": "Kit facial Bioaqua anti acné con mascarillas de esencia reparadora, ideal para cuidar la piel con tendencia a imperfecciones."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel con tendencia al acné"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas de cuidado y reparación facial"
+      },
+      {
+        "type": "p",
+        "text": "Marca: BIOAQUA."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Kit de Sueros x3 Bioaqua (3 uds)",
+    "price": 28000,
+    "category": "Piel",
+    "image": "images/real/91.jpg",
+    "slug": 91,
+    "description": [
+      {
+        "type": "p",
+        "text": "Combinación de 3 sueros Bioaqua de 30 ml cada uno para una rutina completa: Retinol (antiedad), Vitamina C (luminosidad) y Ácido Hialurónico (reparación e hidratación)."
+      },
+      {
+        "type": "heading",
+        "text": "Incluye"
+      },
+      {
+        "type": "bullet",
+        "lead": "Suero de Retinol",
+        "text": "Cuidado antiedad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suero de Vitamina C",
+        "text": "Aporta luminosidad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suero de Ácido Hialurónico",
+        "text": "Hidrata y repara."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 3 sueros de 30 ml. Marca: BIOAQUA."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Mascarilla en Velo Ácido Hialurónico Bioaqua",
+    "price": 2500,
+    "category": "Piel",
+    "image": "images/real/92.png",
+    "slug": 92,
+    "description": [
+      {
+        "type": "p",
+        "text": "Dale a tu piel una dosis de hidratación y frescura con nuestra Mascarilla en Velo de Ácido Hialurónico BIOAQUA. Su fórmula ayuda a retener la humedad de la piel, mejorar su suavidad y recuperar su luminosidad natural, brindándote una apariencia más fresca, tersa y revitalizada desde la primera aplicación."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir la Mascarilla de Ácido Hialurónico BIOAQUA?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación intensiva",
+        "text": "Ayuda a retener la humedad de la piel, combatiendo la resequedad y la sensación de tirantez."
+      },
+      {
+        "type": "bullet",
+        "lead": "Piel suave y tersa",
+        "text": "Favorece una apariencia más flexible, suave y saludable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Efecto revitalizante",
+        "text": "Ayuda a mejorar el aspecto de la piel apagada y cansada, devolviéndole su luminosidad natural."
+      },
+      {
+        "type": "bullet",
+        "lead": "Apariencia rejuvenecida",
+        "text": "Contribuye a disminuir temporalmente la apariencia de las líneas finas asociadas a la deshidratación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Sensación refrescante",
+        "text": "Brinda una experiencia de frescura y bienestar durante su aplicación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Formato práctico en velo",
+        "text": "Se adapta al contorno del rostro y facilita la distribución uniforme del sérum sobre la piel."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para cualquier ocasión"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas de cuidado facial."
+      },
+      {
+        "type": "p",
+        "text": "• Piel seca o deshidratada."
+      },
+      {
+        "type": "p",
+        "text": "• Preparación de la piel antes del maquillaje."
+      },
+      {
+        "type": "p",
+        "text": "• Momentos de relajación y cuidado personal."
+      },
+      {
+        "type": "p",
+        "text": "• Revitalización de la piel después de un día agotador."
+      },
+      {
+        "type": "heading",
+        "text": "Modo de uso"
+      },
+      {
+        "type": "p",
+        "text": "1. Limpia y seca completamente tu rostro."
+      },
+      {
+        "type": "p",
+        "text": "2. Retira la mascarilla del empaque y colócala sobre la piel."
+      },
+      {
+        "type": "p",
+        "text": "3. Déjala actuar entre 15 y 20 minutos, siguiendo las indicaciones del fabricante."
+      },
+      {
+        "type": "p",
+        "text": "4. Retira el velo y masajea suavemente el sérum restante hasta su absorción."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 1 mascarilla facial en velo. Ingrediente destacado: Ácido hialurónico. Marca: BIOAQUA."
+      },
+      {
+        "type": "p",
+        "text": "¡Dale a tu piel la hidratación, suavidad y luminosidad que merece! Transforma tu rutina facial en una experiencia de bienestar y belleza. ¡Haz tu pedido hoy mismo!"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Mascarilla en Velo Vitamina C Bioaqua (5 uds)",
+    "price": 2500,
+    "category": "Piel",
+    "image": "images/real/93.jpg",
+    "slug": 93,
+    "description": [
+      {
+        "type": "p",
+        "text": "Mascarilla en velo de Vitamina C Bioaqua de 25 g, para hidratar la piel y dejarla suave y luminosa."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel opaca o cansada"
+      },
+      {
+        "type": "p",
+        "text": "• Rutinas semanales de cuidado facial"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 25 g por mascarilla. Marca: BIOAQUA."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Mascarilla en Velo Ácido Salicílico Bioaqua",
+    "price": 2500,
+    "category": "Piel",
+    "image": "images/real/94.jpg",
+    "slug": 94,
+    "description": [
+      {
+        "type": "p",
+        "text": "Purifica, calma y equilibra tu piel en solo 15 minutos con un tratamiento intensivo en tela. La Mascarilla en Velo de Ácido Salicílico Bioaqua está impregnada en esencia concentrada que ayuda a limpiar los poros, controlar el exceso de grasa y refrescar el rostro tras días de calor o estrés."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué elegir la Mascarilla en Velo Ácido Salicílico Bioaqua?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Acción purificante y seborreguladora",
+        "text": "El ácido salicílico ayuda a desobstruir poros y reducir el brillo facial."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación sin grasa",
+        "text": "Aporta frescura y humedad equilibrada mientras calma la piel con imperfecciones."
+      },
+      {
+        "type": "bullet",
+        "lead": "Tela suave de ajuste anatómico",
+        "text": "Se adapta cómodamente al contorno del rostro para maximizar la absorción."
+      },
+      {
+        "type": "bullet",
+        "lead": "Resultados visibles en minutos",
+        "text": "Deja la piel más limpia, mate, suave y revitalizada al instante."
+      },
+      {
+        "type": "bullet",
+        "lead": "Presentación individual práctica",
+        "text": "Lista para usar en casa o llevar en tu bolso de viaje."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta a grasa o con tendencia a brotes"
+      },
+      {
+        "type": "p",
+        "text": "• Sesiones semanales de limpieza profunda y relajación"
+      },
+      {
+        "type": "p",
+        "text": "• Preparar la piel antes de un evento especial"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 1 mascarilla en velo de 25 g"
+      },
+      {
+        "type": "p",
+        "text": "¡Regálale a tu piel 15 minutos de pureza y frescura instantánea! Haz tu pedido hoy mismo antes de que se agoten."
+      }
+    ]
+  },
 ];
