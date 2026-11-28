@@ -1,7 +1,7 @@
 // Carrito de compras Camilove - basado en localStorage, sin backend.
 (function () {
   var STORAGE_KEY = "camilove_cart";
-  var MIN_PURCHASE = 50000;
+  var MIN_PURCHASE = 49900;
 
   function formatPrice(n) {
     return "$" + Number(n).toLocaleString("es-CO");
@@ -69,7 +69,7 @@
   }
 
   function getCartCount() {
-    return getCart().reduce(function (sum, i) { return sum + i.qty; }, 0);
+    return getCartDetails().reduce(function (sum, d) { return sum + d.qty; }, 0);
   }
 
   function getCartTotal() {
