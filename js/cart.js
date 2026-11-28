@@ -37,6 +37,16 @@
       cart.push({ id: id, qty: qty });
     }
     saveCart(cart);
+    if (window.fbq) {
+      var prod = getProductById(id);
+      fbq("track", "AddToCart", {
+        content_ids: [String(id)],
+        content_name: prod ? prod.name : undefined,
+        content_type: "product",
+        value: prod ? prod.price * qty : undefined,
+        currency: "COP"
+      });
+    }
   }
 
   function setQty(id, qty) {
