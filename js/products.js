@@ -1,5 +1,4 @@
-// Catálogo Camilove - Julio 2026
-// Productos actualizados con fotos e informacion real enviada por la clienta.
+// Catálogo Camilove - Noviembre 2026
 window.CAMILOVE_PRODUCTS = [
   {
     "id": 2,
@@ -68,139 +67,110 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "⚠️ ¡Atención! Promoción válida solo por este mes o hasta agotar existencias. Quedan pocas unidades disponibles."
       }
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Kit de Lujo Retino Anti-Envejecimiento",
-    "price": 51900,
-    "category": "Piel",
-    "image": "images/real/3.jpg",
-    "slug": 3,
-    "description": [
-      {
-        "type": "p",
-        "text": "¿Sientes que tu piel ha perdido su firmeza y luminosidad? Descubre el poder transformador del Retinol Puro con nuestro exclusivo Kit de Lujo. No es solo un set de belleza, es la mejor inversión que puedes hacer por la salud y juventud de tu piel."
-      },
-      {
-        "type": "heading",
-        "text": "¿Qué Lograrás con el Kit de Retinol de Lujo de BioAqua?"
-      },
-      {
-        "type": "p",
-        "text": "No te conformes con menos. Este sistema de cuidado de la piel de 6 pasos trabaja en sinergia para ofrecerte resultados reales y duraderos:"
-      },
-      {
-        "type": "bullet",
-        "lead": "[Icono Reduce] REDUCCIÓN DE ARRUGAS VISIBLE",
-        "text": "Minimiza la apariencia de líneas de expresión y arrugas profundas, suavizando la textura de tu rostro."
-      },
-      {
-        "type": "bullet",
-        "lead": "[Icono Renueva] RENOVACIÓN CELULAR PROFUNDA",
-        "text": "Estimula la producción natural de colágeno y elastina, los pilares de una piel joven y elástica."
-      },
-      {
-        "type": "bullet",
-        "lead": "[Icono Reafirma] FIRMEZA Y ELASTICIDAD",
-        "text": "Mejora la estructura de la piel, proporcionando un efecto tensor que redefine el contorno facial."
-      },
-      {
-        "type": "bullet",
-        "lead": "[Icono Hidrata] HIDRATACIÓN INTENSA",
-        "text": "Restaura la barrera cutánea y restaura profundamente, manteniendo tu piel hidratada y flexible durante todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "[Icono Protege] PROTECCIÓN TOTAL",
-        "text": "Combate activamente los signos del envejecimiento precoz causados por el estrés ambiental y los radicales libres."
-      },
-      {
-        "type": "p",
-        "text": "Invierta hoy en su piel. Su yo del futuro se lo agradecerá eternamente."
-      },
-      {
-        "type": "heading",
-        "text": "Un Compromiso con tu Belleza y Seguridad"
-      },
-      {
-        "type": "p",
-        "text": "Nuestro Kit de Lujo está respaldado por los más altos estándares de calidad para tu total tranquilidad:"
-      },
-      {
-        "type": "bullet",
-        "lead": "FÓRMULA CON RETINOL PURO",
-        "text": "Ingrediente estrella con eficacia probada científicamente."
-      },
-      {
-        "type": "bullet",
-        "lead": "RESULTADOS VISIBLES",
-        "text": "Diseñado para mostrar mejoras desde las primeras semanas de uso."
-      },
-      {
-        "type": "bullet",
-        "lead": "DERMATOLÓGICAMENTE PROBADO",
-        "text": "Seguro y suave para la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "APTO PARA TODO TIPO DE PIEL",
-        "text": "Una solución versátil para cualquier necesidad antienvejecimiento."
-      },
-      {
-        "type": "heading",
-        "text": "🔥 OFERTA ESPECIAL DE LANZAMIENTO 🔥"
-      },
-      {
-        "type": "p",
-        "text": "¡No dejes pasar esta oportunidad única! Llévate el Kit Completo de Lujo Antienvejecimiento con Retinol a un precio irresistible:"
-      },
-      {
-        "type": "heading",
-        "text": "Por solo $51.900 COP"
-      },
-      {
-        "type": "heading",
-        "text": "⚠️ ¡IMPORTANTE! Esta oferta es EXCLUSIVA SOLO POR ESTE MES."
-      },
-      {
-        "type": "heading",
-        "text": "¿Estás lista para transformar tu piel y lucir más joven?"
-      }
-    ]
+    ],
+    "oldPrice": 55000,
+    "bw": true
   },
   {
     "id": 4,
     "name": "Kit de Arroz Rice Raw Pulp - Aclara Manchas",
-    "price": 44900,
+    "price": 42900,
     "category": "Piel",
     "image": "images/real/4.jpg",
     "slug": 4,
     "description": [
-      { "type": "p", "text": "¡Descubre el poder del extracto de arroz para una piel radiante, uniforme y libre de manchas!" },
-      { "type": "p", "text": "¿Sientes que el sol, el estrés o el paso del tiempo han dejado marcas en tu rostro? Devuélvele la vitalidad, la frescura y la luminosidad natural a tu piel con el Kit Completo Bioaqua Rice Raw Pulp, el secreto milenario de cuidado facial que transforma tu rutina en una experiencia de spa." },
-      { "type": "heading", "text": "¿Por qué el Kit de Arroz Bioaqua es perfecto para ti?" },
-      { "type": "bullet", "lead": "Ilumina y reduce manchas", "text": "Difumina gradualmente las imperfecciones e hiperpigmentaciones causadas por la exposición solar, revelando un tono homogéneo y deslumbrante." },
-      { "type": "bullet", "lead": "Nutrición e hidratación profunda", "text": "Restaura la barrera natural de tu rostro, aportando suavidad extrema y eliminando la resequedad desde la primera aplicación." },
-      { "type": "bullet", "lead": "Unifica el tono de la piel", "text": "Devuelve la luz y el resplandor natural a las zonas apagadas o fatigadas." },
-      { "type": "bullet", "lead": "Protección antioxidante", "text": "Fortalece la piel frente a las agresiones del entorno gracias a las propiedades protectoras del extracto natural de arroz." },
-      { "type": "heading", "text": "Todo lo que tu rostro necesita en un solo set" },
-      { "type": "bullet", "lead": "Limpiador Facial (100g)", "text": "Purifica los poros a profundidad, eliminando impurezas y exceso de grasa sin resecar." },
-      { "type": "bullet", "lead": "Tónico Hidratante (120ml)", "text": "Equilibra el pH de tu piel, minimiza la apariencia de los poros y la prepara para absorber al máximo los nutrientes." },
-      { "type": "bullet", "lead": "Serum Concentrado (15ml)", "text": "Una potente dosis de activos que penetra en las capas más profundas para aclarar y revitalizar intensamente." },
-      { "type": "bullet", "lead": "Crema Facial Antioxidante (50g)", "text": "Sella la humedad, aporta firmeza y mantiene tu piel suave y protegida durante todo el día." },
-      { "type": "bullet", "lead": "Contorno de Ojos (20g)", "text": "Atenúa las líneas de expresión, suaviza las ojeras y descongestiona la mirada." },
-      { "type": "heading", "text": "Resultados visibles, fórmula respetuosa" },
-      { "type": "bullet", "lead": "Para todo tipo de piel", "text": "Fórmula suave y ligera que se adapta perfectamente a pieles secas, mixtas, grasas o sensibles." },
-      { "type": "bullet", "lead": "Ingredientes de origen natural", "text": "Enriquecido con extracto puro de arroz para un cuidado delicado y efectivo." },
-      { "type": "bullet", "lead": "Cruelty-Free", "text": "Producto libre de crueldad animal." },
-      { "type": "p", "text": "¡Oferta por tiempo limitado! Llévate el Kit Completo Bioaqua Rice Raw Pulp a un precio especial de lanzamiento. Consíguelo hoy por solo $44.900 COP y comienza a disfrutar de una piel visiblemente más clara, suave y radiante." }
-    ]
+      {
+        "type": "p",
+        "text": "¡Descubre el poder del extracto de arroz para una piel radiante, uniforme y libre de manchas!"
+      },
+      {
+        "type": "p",
+        "text": "¿Sientes que el sol, el estrés o el paso del tiempo han dejado marcas en tu rostro? Devuélvele la vitalidad, la frescura y la luminosidad natural a tu piel con el Kit Completo Bioaqua Rice Raw Pulp, el secreto milenario de cuidado facial que transforma tu rutina en una experiencia de spa."
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué el Kit de Arroz Bioaqua es perfecto para ti?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Ilumina y reduce manchas",
+        "text": "Difumina gradualmente las imperfecciones e hiperpigmentaciones causadas por la exposición solar, revelando un tono homogéneo y deslumbrante."
+      },
+      {
+        "type": "bullet",
+        "lead": "Nutrición e hidratación profunda",
+        "text": "Restaura la barrera natural de tu rostro, aportando suavidad extrema y eliminando la resequedad desde la primera aplicación."
+      },
+      {
+        "type": "bullet",
+        "lead": "Unifica el tono de la piel",
+        "text": "Devuelve la luz y el resplandor natural a las zonas apagadas o fatigadas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Protección antioxidante",
+        "text": "Fortalece la piel frente a las agresiones del entorno gracias a las propiedades protectoras del extracto natural de arroz."
+      },
+      {
+        "type": "heading",
+        "text": "Todo lo que tu rostro necesita en un solo set"
+      },
+      {
+        "type": "bullet",
+        "lead": "Limpiador Facial (100g)",
+        "text": "Purifica los poros a profundidad, eliminando impurezas y exceso de grasa sin resecar."
+      },
+      {
+        "type": "bullet",
+        "lead": "Tónico Hidratante (120ml)",
+        "text": "Equilibra el pH de tu piel, minimiza la apariencia de los poros y la prepara para absorber al máximo los nutrientes."
+      },
+      {
+        "type": "bullet",
+        "lead": "Serum Concentrado (15ml)",
+        "text": "Una potente dosis de activos que penetra en las capas más profundas para aclarar y revitalizar intensamente."
+      },
+      {
+        "type": "bullet",
+        "lead": "Crema Facial Antioxidante (50g)",
+        "text": "Sella la humedad, aporta firmeza y mantiene tu piel suave y protegida durante todo el día."
+      },
+      {
+        "type": "bullet",
+        "lead": "Contorno de Ojos (20g)",
+        "text": "Atenúa las líneas de expresión, suaviza las ojeras y descongestiona la mirada."
+      },
+      {
+        "type": "heading",
+        "text": "Resultados visibles, fórmula respetuosa"
+      },
+      {
+        "type": "bullet",
+        "lead": "Para todo tipo de piel",
+        "text": "Fórmula suave y ligera que se adapta perfectamente a pieles secas, mixtas, grasas o sensibles."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ingredientes de origen natural",
+        "text": "Enriquecido con extracto puro de arroz para un cuidado delicado y efectivo."
+      },
+      {
+        "type": "bullet",
+        "lead": "Cruelty-Free",
+        "text": "Producto libre de crueldad animal."
+      },
+      {
+        "type": "p",
+        "text": "¡Oferta por tiempo limitado! Llévate el Kit Completo Bioaqua Rice Raw Pulp a un precio especial de lanzamiento. Consíguelo hoy por solo $44.900 COP y comienza a disfrutar de una piel visiblemente más clara, suave y radiante."
+      }
+    ],
+    "oldPrice": 48000,
+    "bw": true
   },
   {
     "id": 5,
     "name": "Kit Flor de Cerezos",
-    "price": 39900,
+    "price": 35900,
     "category": "Piel",
     "image": "images/real/5.jpg",
     "slug": 5,
@@ -301,12 +271,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Haz que tu piel florezca todos los días! Pide tu kit hoy mismo y luce un rostro radiante."
       }
-    ]
+    ],
+    "oldPrice": 40000,
+    "bw": true
   },
   {
     "id": 6,
     "name": "Kit Especial de Retinol Edición Limitada",
-    "price": 44900,
+    "price": 39900,
     "category": "Piel",
     "image": "images/real/6.jpg",
     "slug": 6,
@@ -414,12 +386,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Aprovecha hoy esta oportunidad! Oferta disponible solo por este mes. Invierte en tu piel hoy, lo agradecerás siempre."
       }
-    ]
+    ],
+    "oldPrice": 45000,
+    "bw": true
   },
   {
     "id": 7,
     "name": "Kit Facial de Rosas by Bioaqua",
-    "price": 44900,
+    "price": 39900,
     "category": "Piel",
     "image": "images/real/7.jpg",
     "slug": 7,
@@ -568,12 +542,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Pide el tuyo ahora y comienza a disfrutar de una piel radiante todos los días!"
       }
-    ]
+    ],
+    "oldPrice": 45000,
+    "bw": true
   },
   {
     "id": 8,
     "name": "Kit de Ácido Hialurónico Edición Limitada",
-    "price": 43900,
+    "price": 40900,
     "category": "Piel",
     "image": "images/real/8.jpg",
     "slug": 8,
@@ -684,7 +660,9 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Dale a tu piel el cuidado que se merece! Pide tu kit hoy y comienza a ver los resultados desde el primer uso."
       }
-    ]
+    ],
+    "oldPrice": 45000,
+    "bw": true
   },
   {
     "id": 9,
@@ -779,12 +757,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Toma el control de tu piel hoy mismo y luce un rostro renovado, sano y radiante!"
       }
-    ]
+    ],
+    "oldPrice": 44000,
+    "bw": true
   },
   {
     "id": 10,
     "name": "Kit Mini de Cuidado Facial (Viajero)",
-    "price": 25900,
+    "price": 22900,
     "category": "Piel",
     "image": "images/real/10.jpg",
     "slug": 10,
@@ -886,12 +866,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Lleva tu rutina a todos lados y luce una piel sana y radiante todos los días!"
       }
-    ]
+    ],
+    "oldPrice": 25000,
+    "bw": true
   },
   {
     "id": 11,
     "name": "Kit Viajero Vitamina C",
-    "price": 24900,
+    "price": 22900,
     "category": "Piel",
     "image": "images/real/11.jpg",
     "slug": 11,
@@ -990,12 +972,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Todo lo que tu piel necesita en un solo kit! Dale a tu rostro el cuidado luminoso que merece hoy mismo."
       }
-    ]
+    ],
+    "oldPrice": 25000,
+    "bw": true
   },
   {
     "id": 12,
     "name": "Kit Viajero Arroz Rice Raw Pulp",
-    "price": 24900,
+    "price": 22900,
     "category": "Piel",
     "image": "images/real/12.jpg",
     "slug": 12,
@@ -1093,12 +1077,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Lleva el cuidado natural del arroz a todas partes y dale a tu rostro la luminosidad que merece!"
       }
-    ]
+    ],
+    "oldPrice": 25000,
+    "bw": true
   },
   {
     "id": 13,
     "name": "Kit Pure Skin Antiacné",
-    "price": 29900,
+    "price": 27900,
     "category": "Piel",
     "image": "images/real/13.jpg",
     "slug": 13,
@@ -1187,137 +1173,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "¡Transforma tu piel y recupera la confianza en tu rostro hoy mismo!"
       }
-    ]
-  },
-  {
-    "id": 14,
-    "name": "Kit Reafirmante Multifuncional (Granada)",
-    "price": 44900,
-    "category": "Cuerpo",
-    "image": "images/real/14.jpg",
-    "slug": 14,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Piel Más Firme, Joven y Radiante Todos los Días"
-      },
-      {
-        "type": "p",
-        "text": "Aprovecha el poder natural de la granada para devolverle la juventud, elasticidad y firmeza a tu piel. Este tratamiento integral combina vitaminas, polifenoles y un alto contenido de antioxidantes que revitalizan, protegen y transforman la textura de tu piel en las zonas más delicadas y expuestas de tu cuerpo."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Efecto Reafirmante Intenso",
-        "text": "Mejora de forma visible la elasticidad y la firmeza cutánea."
-      },
-      {
-        "type": "bullet",
-        "lead": "Revitalización Completa",
-        "text": "Aporta una luminosidad natural y restaura la vitalidad de las pieles cansadas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Escudo Antioxidante",
-        "text": "Combate el daño causado por los radicales libres y previene el envejecimiento prematuro."
-      },
-      {
-        "type": "bullet",
-        "lead": "Nutrición e Hidratación Profunda",
-        "text": "Mantiene la piel tersa, suave y humectada a lo largo del día."
-      },
-      {
-        "type": "bullet",
-        "lead": "Textura Lisa y Homogénea",
-        "text": "Suaviza la superficie del rostro y cuerpo, dejándola más uniforme y saludable."
-      },
-      {
-        "type": "heading",
-        "text": "Áreas de Aplicación"
-      },
-      {
-        "type": "bullet",
-        "lead": "Rostro",
-        "text": "Logra una tez más firme, suave, hidratada y radiante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuello",
-        "text": "Ayuda a tonificar y mejorar la firmeza en una de las zonas más propensas a perder elasticidad."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuerpo",
-        "text": "Ideal para mantener la piel tonificada, suave e intensamente rejuvenecida."
-      },
-      {
-        "type": "heading",
-        "text": "¿Qué Incluye el Kit?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpiador Facial de Granada (Pomegranate Facial Wash)",
-        "text": "Limpia e ilumina suavemente eliminando impurezas."
-      },
-      {
-        "type": "p",
-        "text": "Serum Facial Concentrado (Firming Essential Face Serum - 30ml): Aporta máxima firmeza e hidratación."
-      },
-      {
-        "type": "p",
-        "text": "Loción Esencial Reafirmante (Firming Essential Lotion - 100ml): Equilibra y nutre la piel del rostro y cuello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Crema Facial Nutritiva (Disaar Pomegranate Aqua Cream)",
-        "text": "Sella la hidratación y protege la barrera cutánea."
-      },
-      {
-        "type": "bullet",
-        "lead": "Contorno de Ojos Revitalizante (Revitalizing Eyes Cream)",
-        "text": "Reduce signos de fatiga y suaviza líneas de expresión."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "Rico en Extracto Natural de Granada"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Multifuncional de Cuidado Integral"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Todo Tipo de Piel"
-      },
-      {
-        "type": "heading",
-        "text": "Uso Diario (Día y Noche)"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "heading",
-        "text": "$44.900 COP (Kit Completo)"
-      },
-      {
-        "type": "p",
-        "text": "¡Dale a tu piel el cuidado antiedad definitivo y luche una apariencia joven y tonificada hoy mismo!"
-      }
-    ]
+    ],
+    "oldPrice": 30000,
+    "bw": true
   },
   {
     "id": 15,
     "name": "Protector Solar FPS 50+ (Niacinamida / Vitamina C / Hombres)",
-    "price": 14900,
+    "price": 14000,
     "category": "Piel",
     "image": "images/real/15.jpg",
     "slug": 15,
@@ -1427,200 +1290,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "¡Protege tu belleza natural todos los días con Bioaqua!"
       }
-    ]
-  },
-  {
-    "id": 16,
-    "name": "Aceite de Arroz Bioaqua para Cabello",
-    "price": 14900,
-    "category": "Cabello",
-    "image": "images/real/16.jpg",
-    "slug": 16,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Repara, Hidrata y Fortalece tu Cabello Desde la Raíz"
-      },
-      {
-        "type": "p",
-        "text": "Descubre el secreto ancestral del extracto de arroz transformado en una fórmula ligera y nutritiva. El Aceite Capilar Rice Raw Pulp de Bioaqua penetra profundamente en la fibra capilar para reparar el daño, controlar el frizz y devolverle a tu melena la fuerza, suavidad y brillo natural que necesita."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Reparación y Nutrición Intensa",
-        "text": "Penetra la fibra capilar para restaurar el cabello dañado y sellar las puntas abiertas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación Profunda",
-        "text": "Aporta una humectación duradera que deja el cabello sedoso, manejable y liviano."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fortalecimiento Anti-Caída",
-        "text": "Fortalece la hebra desde la raíz, reduciendo notablemente la rotura y la caída por quiebre."
-      },
-      {
-        "type": "bullet",
-        "lead": "Brillo y Vitalidad Natural",
-        "text": "Devuelve la luminosidad y elasticidad perdida a las melenas opacas o maltratadas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Protección Ambiental y Térmica",
-        "text": "Crea una barrera protectora contra el calor de secadores/planchas, la contaminación y los factores externos."
-      },
-      {
-        "type": "heading",
-        "text": "¿Para Quién es Ideal?"
-      },
-      {
-        "type": "p",
-        "text": "Cabello seco, maltratado o procesado químicamente (tintes, decoloraciones)."
-      },
-      {
-        "type": "heading",
-        "text": "Cabello con frizz o falta de brillo natural."
-      },
-      {
-        "type": "heading",
-        "text": "Personas que buscan fortalecer la hebra capilar y prevenir la caída."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso"
-      },
-      {
-        "type": "heading",
-        "text": "Aplica unas gotas en la palma de tu mano."
-      },
-      {
-        "type": "p",
-        "text": "Frota suavemente y distribuye de manera uniforme sobre el cabello húmedo o seco."
-      },
-      {
-        "type": "p",
-        "text": "Enfócate de medios a puntas (evita la raíz si tu cabello es de tendencia grasa)."
-      },
-      {
-        "type": "p",
-        "text": "No requiere enjuague. Peina como de costumbre y disfruta de un acabado sedoso."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "Extracto de Arroz 100% Natural"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Todo Tipo de Cabello"
-      },
-      {
-        "type": "heading",
-        "text": "Uso Diario (Día y Noche)"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Ligera de Rápida Absorción (Sin Sensación Pesada)"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "p",
-        "text": "¡Transforma tu cabello y luce una melena fuerte, suave y radiante todos los días!"
-      }
-    ]
-  },
-  {
-    "id": 17,
-    "name": "Pestañina Fucsia Pantera Rosa",
-    "price": 23500,
-    "category": "Maquillaje",
-    "image": "images/real/17.jpg",
-    "slug": 17,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Título",
-        "text": "¡Lleva tus pestañas al siguiente nivel con Pestañina Fucsia Pantera Rosa!"
-      },
-      {
-        "type": "bullet",
-        "lead": "Subtítulo",
-        "text": "Olvida las pestañas aburridas y prepárate para una mirada de infarto. Con Pestañina Fucsia Pantera Rosa, conseguirás un volumen espectacular, una definición perfecta y un color fucsia intenso que no pasará desapercibido. ¡Es el toque de color que le faltaba a tu vida!"
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Volumen increíble",
-        "text": "Pestañas más largas, densas y con un volumen que desafía la gravedad."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tecnología Peel-off",
-        "text": "Olvídate de los desmaquillantes agresivos. Esta pestañina se retira fácilmente con agua tibia, sin dañar tus pestañas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Lavable",
-        "text": "Fácil de quitar y limpiar, para que tu rutina de belleza sea más sencilla."
-      },
-      {
-        "type": "bullet",
-        "lead": "Larga duración",
-        "text": "Disfruta de un color vibrante que se mantiene perfecto durante todo el día, sin correrse ni manchar."
-      },
-      {
-        "type": "bullet",
-        "lead": "Alta pigmentación",
-        "text": "Color fucsia intenso en cada aplicación, para una mirada llena de personalidad."
-      },
-      {
-        "type": "heading",
-        "text": "Por qué te encantará:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Fina pestañina",
-        "text": "Su cepillo especial separa, define y realza cada pestaña, para un resultado impecable."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula avanzada",
-        "text": "Con ingredientes naturales que cuidan tu piel, para que luzcas bella y radiante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ideal para cualquier ocasión",
-        "text": "Úsala a diario para un toque de color sutil o en eventos especiales para una mirada de impacto."
-      },
-      {
-        "type": "heading",
-        "text": "¡No esperes más y consigue la tuya!"
-      },
-      {
-        "type": "bullet",
-        "lead": "Pocas unidades disponibles",
-        "text": "¡No te quedes sin la tuya! Corre y aprovecha esta oferta exclusiva."
-      }
-    ]
+    ],
+    "oldPrice": 15000,
+    "bw": true
   },
   {
     "id": 18,
     "name": "Crema Aclarante Zonal",
-    "price": 17900,
+    "price": 15900,
     "category": "Piel",
     "image": "images/real/18.jpg",
     "slug": 18,
@@ -1710,251 +1387,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Devuélvele la frescura, el tono uniforme y la suavidad a tu piel hoy mismo!"
       }
-    ]
-  },
-  {
-    "id": 19,
-    "name": "Mango Extract Crema Reafirmante Busto",
-    "price": 14900,
-    "category": "Cuerpo",
-    "image": "images/real/19.jpg",
-    "slug": 19,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Realza tu Belleza Natural con Firmeza y Tonificación"
-      },
-      {
-        "type": "p",
-        "text": "Devuélvele a tu piel la elasticidad y tonificación que necesita con el poder nutritivo del extracto de mango. La Crema Reafirmante Mango Extract Bioaqua está diseñada para definir, suavizar y mejorar visiblemente la apariencia del busto y escote, aportando una firmeza natural y una hidratación profunda."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Reafirma y Tonifica",
-        "text": "Mejora la firmeza y elasticidad en la zona del busto y escote."
-      },
-      {
-        "type": "bullet",
-        "lead": "Nutrición e Hidratación Intensa",
-        "text": "Deja la piel suave, tersa y con un aspecto rejuvenecido."
-      },
-      {
-        "type": "bullet",
-        "lead": "Mejora el Aspecto General",
-        "text": "Ayuda a definir la figura y realzar la apariencia natural del pecho."
-      },
-      {
-        "type": "bullet",
-        "lead": "Poder Antioxidante del Mango",
-        "text": "Rico en vitaminas y antioxidantes que revitalizan y cuidan la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Absorción Rápida",
-        "text": "Textura agradable que se integra fácilmente sin dejar sensación pegajosa."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso y Recomendaciones"
-      },
-      {
-        "type": "p",
-        "text": "Aplica una cantidad adecuada sobre la piel limpia de la zona del busto y escote."
-      },
-      {
-        "type": "p",
-        "text": "Realiza masajes circulares ascendentes con suave presión hasta su completa absorción."
-      },
-      {
-        "type": "heading",
-        "text": "Utiliza diariamente, preferiblemente tras la ducha."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tip de Optimización",
-        "text": "Combina su uso con una rutina regular de ejercicios focalizados en pecho para potenciar y acelerar los resultados."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "Extracto Natural de Mango"
-      },
-      {
-        "type": "heading",
-        "text": "Mejora Gradual y Visible de la Firmeza"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Suave e Hidratante para Uso Diario"
-      },
-      {
-        "type": "heading",
-        "text": "Cuidado Focalizado y Seguro"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "p",
-        "text": "¡Realza tu figura y luctuosamente luce una piel más firme, elástica y saludable todos los días!"
-      }
-    ]
-  },
-  {
-    "id": 21,
-    "name": "Crema Antiestrías con Masajeador Aichun",
-    "price": 17900,
-    "category": "Cuerpo",
-    "image": "images/real/21.jpg",
-    "slug": 21,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Suaviza, Nutre y Reafirma Tu Piel"
-      },
-      {
-        "type": "p",
-        "text": "Tu piel merece el mejor cuidado en cada etapa de tu vida. La Crema Antiestrías de Aichun Beauty combina una poderosa fórmula nutritiva con un innovador aplicador en masajeador para prevenir, reducir y atenuar visiblemente las estrías, devolviéndole a tu piel la elasticidad, firmeza y suavidad que necesita."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Destacados"
-      },
-      {
-        "type": "bullet",
-        "lead": "Resultados Visibles",
-        "text": "Ayuda a desvanecer progresivamente la apariencia de estrías tanto nuevas como antiguas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Firmeza y Elasticidad",
-        "text": "Nutre en profundidad las capas de la piel, dejándola más resistente, suave y elástica."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tecnología Roller Ball Integrada",
-        "text": "Su cabezal masajeador estimula la circulación sanguínea y maximiza la absorción de los principios activos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Nutrición e Hidratación Intensa",
-        "text": "Restaura la textura cutánea y ayuda a reparar los tejidos desde las capas más profundas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Apta para Todo Tipo de Piel",
-        "text": "Ideal para acompañar cambios bruscos de peso, etapas de crecimiento o momentos especiales como el embarazo y posparto."
-      },
-      {
-        "type": "heading",
-        "text": "Ingredientes Clave Que Cuidan Tu Piel"
-      },
-      {
-        "type": "bullet",
-        "lead": "Ácido Hialurónico",
-        "text": "Hidrata profundamente y mejora la elasticidad cutánea."
-      },
-      {
-        "type": "bullet",
-        "lead": "Vitamina E",
-        "text": "Nutre, regenera y protege la barrera natural de la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Centella Asiática",
-        "text": "Reconocida por sus propiedades reparadoras y reafirmantes."
-      },
-      {
-        "type": "bullet",
-        "lead": "Colágeno Hidrolizado",
-        "text": "Aporta tonicidad y mejora la textura general."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso"
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Coloca el producto sobre la piel limpia en zonas de interés (abdomen, caderas, glúteos, muslos o busto)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajea",
-        "text": "Desliza el aplicador de bolitas haciendo movimientos circulares durante 2 a 3 minutos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Absorbe",
-        "text": "Permite que la fórmula se absorba por completo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Frecuencia",
-        "text": "Utiliza diariamente por la mañana y por la noche para obtener los mejores resultados."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal Para"
-      },
-      {
-        "type": "heading",
-        "text": "Embarazadas y etapa de posparto"
-      },
-      {
-        "type": "heading",
-        "text": "Cambios constantes de peso"
-      },
-      {
-        "type": "heading",
-        "text": "Adolescentes en etapa de crecimiento"
-      },
-      {
-        "type": "heading",
-        "text": "Rutinas de tonificación y ejercicio"
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Parabenos ni Siliconas"
-      },
-      {
-        "type": "heading",
-        "text": "No Testeado en Animales (Cruelty-Free)"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Segura y Efectiva"
-      },
-      {
-        "type": "heading",
-        "text": "Uso Diario Recomendado"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "p",
-        "text": "¡Suaviza tus estrías, nutre tu piel y recupera tu confianza desde hoy mismo!"
-      }
-    ]
+    ],
+    "oldPrice": 18000,
+    "bw": true
   },
   {
     "id": 22,
     "name": "Crema Reafirmante Hip Up Aichun Beauty",
-    "price": 18900,
+    "price": 17900,
     "category": "Cuerpo",
     "image": "images/real/22.jpg",
     "slug": 22,
@@ -2088,12 +1528,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Transforma tu silueta, reafirma tu piel y luce tu mejor versión hoy mismo!"
       }
-    ]
+    ],
+    "oldPrice": 20000,
+    "bw": true
   },
   {
     "id": 23,
     "name": "Aceite de Coco Natural Camilove 240ml",
-    "price": 9900,
+    "price": 9000,
     "category": "Cuerpo",
     "image": "images/real/23.jpg",
     "slug": 23,
@@ -2206,125 +1648,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Regálale a tu piel el cuidado natural que merece y luce un brillo espectacular todos los días!"
       }
-    ]
-  },
-  {
-    "id": 24,
-    "name": "Crema de Coco 100% Natural Camilove",
-    "price": 11900,
-    "category": "Piel",
-    "image": "images/real/24.jpg",
-    "slug": 24,
-    "description": [
-      {
-        "type": "heading",
-        "text": "¡Hidrata, Nutre y Realza Tu Belleza Natural!"
-      },
-      {
-        "type": "p",
-        "text": "Dale a tu piel y a tu cabello el cuidado supremo que se merecen. La Crema de Coco 100% Natural de Camilove combina las propiedades altamente nutritivas del coco con el poder antioxidante de la Vitamina E y destellos brillantes para brindarte una nutrición profunda y un glow sutil e irresistible."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Destacados"
-      },
-      {
-        "type": "bullet",
-        "lead": "Para Tu Piel",
-        "text": "Brinda una hidratación profunda que suaviza al instante y deja la piel radiante y sedosa."
-      },
-      {
-        "type": "bullet",
-        "lead": "Para Tu Cabello",
-        "text": "Aporta un brillo espectacular, suavidad incomparable y ayuda a reparar y sellar las puntas abiertas o maltratadas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Calma la Piel Reseca",
-        "text": "Restaura la suavidad natural de las zonas más secas o deshidratadas del cuerpo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Destellos Brillantes (Glow Natural)",
-        "text": "Micro-destellos que resaltan el tono natural de la piel y le dan un acabado luminoso deslumbrante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Enriquecida con Vitamina E",
-        "text": "Un poderoso antioxidante de origen natural que protege contra la oxidación y regenera los tejidos."
-      },
-      {
-        "type": "heading",
-        "text": "El Poder del Coco en Tu Rutina"
-      },
-      {
-        "type": "bullet",
-        "lead": "Rico en Ácidos Grasos",
-        "text": "Nutren intensamente desde la primera aplicación."
-      },
-      {
-        "type": "bullet",
-        "lead": "Propiedades Antibacterianas y Antioxidantes",
-        "text": "Protegen tu piel contra agentes externos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Elasticidad y Suavidad",
-        "text": "Devuelve la flexibilidad natural a la piel y la manejabilidad al cabello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Apta para Todo Tipo de Piel y Cabello",
-        "text": "Su fórmula ligera y natural es amigable incluso con pieles sensibles."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso"
-      },
-      {
-        "type": "bullet",
-        "lead": "En la Piel",
-        "text": "Toma una pequeña cantidad y masajéala suavemente sobre la piel limpia (rostro o cuerpo) hasta su completa absorción para lucir un brillo saludable."
-      },
-      {
-        "type": "bullet",
-        "lead": "En el Cabello",
-        "text": "Aplica una pequeña cantidad de medios a puntas sobre el cabello seco o húmedo para controlar el frizz, aportar brillo y sellar la fibra capilar."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "100% Natural"
-      },
-      {
-        "type": "heading",
-        "text": "Con Vitamina E Antioxidante"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Multiuso (Piel y Cabello)"
-      },
-      {
-        "type": "heading",
-        "text": "Aroma Delicioso y Textura Suave"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "p",
-        "text": "¡Transforma tu piel y cabello con la nutrición pura del coco y luce radiante en todo momento!"
-      }
-    ]
+    ],
+    "oldPrice": 10000,
+    "bw": true
   },
   {
     "id": 25,
     "name": "Aceite de Naranja 100% Puro y Natural",
-    "price": 11900,
+    "price": 9000,
     "category": "Piel",
     "image": "images/real/25.jpg",
     "slug": 25,
@@ -2418,12 +1749,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Revitaliza tu piel con la energía refrescante de la naranja y luce un resplandor radiante cada día!"
       }
-    ]
+    ],
+    "oldPrice": 10000,
+    "bw": true
   },
   {
     "id": 26,
     "name": "Aceite de Rosa Mosqueta Camilove",
-    "price": 7900,
+    "price": 10900,
     "category": "Piel",
     "image": "images/real/26.jpg",
     "slug": 26,
@@ -2517,12 +1850,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Dale a tu piel el tratamiento regenerador más completo y recupera su brillo natural!"
       }
-    ]
+    ],
+    "oldPrice": 12000,
+    "bw": true
   },
   {
     "id": 27,
     "name": "Aceite de Ricino con Vitamina E",
-    "price": 9900,
+    "price": 10900,
     "category": "Cabello",
     "image": "images/real/27.jpg",
     "slug": 27,
@@ -2636,106 +1971,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "Belleza que Viene de la Naturaleza. Camilove, Siempre Contigo."
       }
-    ]
-  },
-  {
-    "id": 28,
-    "name": "Aceite de Almendras Camilove",
-    "price": 9900,
-    "category": "Piel",
-    "image": "images/real/28.jpg",
-    "slug": 28,
-    "description": [
-      {
-        "type": "heading",
-        "text": "¿Quieres una Piel Más Hermosa, Nutrida y Sedosa?"
-      },
-      {
-        "type": "p",
-        "text": "Siente la caricia de la naturaleza en tu piel. El Aceite de Almendras 100% Puro y Natural de Camilove es la solución perfecta para devolverle la vitalidad, hidratación y frescura a tu piel. Diseñado para nutrir e hidratar profundamente, este aceite transforma la textura cutánea dejándola visiblemente más saludable, tersa y luminosa desde la primera aplicación."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación Profunda e Intensa",
-        "text": "Penetra suavemente en la piel, sellando la humedad y dejándola aterciopelada y suave al tacto durante todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "Mejora la Elasticidad",
-        "text": "Nutre los tejidos para mantener la piel firme, flexible y con un aspecto joven y rejuvenecido."
-      },
-      {
-        "type": "bullet",
-        "lead": "Atenúa Marcas y Cicatrices",
-        "text": "Ayuda a reducir visiblemente la apariencia de estrías, cicatrices y manchas, unificando el tono de la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Escudo Protector",
-        "text": "Refuerza la barrera cutánea natural contra el envejecimiento prematuro y la resequedad causada por factores ambientales."
-      },
-      {
-        "type": "bullet",
-        "lead": "Elixir Ideal para Masajes",
-        "text": "Proporciona un deslizamiento perfecto para masajes corporales que relajan los músculos y renuevan la piel."
-      },
-      {
-        "type": "heading",
-        "text": "Zonas de Aplicación y Uso Versátil"
-      },
-      {
-        "type": "bullet",
-        "lead": "Rostro y Cuello",
-        "text": "Aplica unas gotas sobre la piel limpia para una nutrición nocturna reparadora."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuidado Corporal",
-        "text": "Úsalo después de la ducha sobre la piel húmeda para retener la hidratación máxima."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajes Terapéuticos",
-        "text": "Su textura ligera y sedosa permite masajear suavemente el cuerpo, aliviando la tensión mientras humecta."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "100% Puro y Natural"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Todo Tipo de Piel (Incluso pieles sensibles)"
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para Uso Diario (Día y Noche)"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula de Absorción Suave que Nutre, Protege y Suaviza"
-      },
-      {
-        "type": "heading",
-        "text": "¡Llévalo hoy por solo $9.900 COP!"
-      },
-      {
-        "type": "p",
-        "text": "Belleza natural que se siente, se ve y se vive. Camilove, Cuidamos tu Piel, Amamos lo Natural."
-      }
-    ]
+    ],
+    "oldPrice": 12000,
+    "bw": true
   },
   {
     "id": 29,
     "name": "Aceite de Romero para Cabello Camilove",
-    "price": 9900,
+    "price": 9000,
     "category": "Cabello",
     "image": "images/real/29.jpg",
     "slug": 29,
@@ -2844,12 +2087,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Devuélvele la fuerza y la vitalidad a tu cabello con el poder ancestral del romero!"
       }
-    ]
+    ],
+    "oldPrice": 10000,
+    "bw": true
   },
   {
     "id": 30,
     "name": "Aceite de Chocolate Camilove",
-    "price": 9900,
+    "price": 9000,
     "category": "Piel",
     "image": "images/real/30.jpg",
     "slug": 30,
@@ -2963,235 +2208,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Siente la caricia del cacao y convierte tu rutina diaria en un momento de puro spa en casa!"
       }
-    ]
-  },
-  {
-    "id": 31,
-    "name": "Aceite Capilar y Corporal Romero Lissia",
-    "price": 10900,
-    "category": "Cabello",
-    "image": "images/real/31.jpg",
-    "slug": 31,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Nutrición, Brillo y Frescura Multifuncional"
-      },
-      {
-        "type": "p",
-        "text": "¿Buscas un producto versátil que fortalezca tu cabello y cuide tu piel al mismo tiempo? El Aceite Capilar y Corporal de Romero Lissia es una fórmula avanzada enriquecida con aceite de romero y filtro solar, diseñada para revitalizar, hidratar y proteger tu belleza natural desde la primera aplicación."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Previene la Caída Capilar",
-        "text": "Fortalece los folículos desde la raíz, estimulando un crecimiento sano y reduciendo progresivamente la caída del cabello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Nutrición e Hidratación Profunda",
-        "text": "Aporta suavidad y flexibilidad tanto al cabello como a la piel, combatiendo la resequedad."
-      },
-      {
-        "type": "bullet",
-        "lead": "Brillo Natural Radiante",
-        "text": "Devuelve la luz y la vitalidad a las melenas opacas y maltratadas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Protección con Filtro Solar",
-        "text": "Crea una barrera protectora frente a los efectos dañinos del sol y la radiación diaria."
-      },
-      {
-        "type": "bullet",
-        "lead": "Sensación de Frescura",
-        "text": "Su aroma herbal estimulante tonifica el cuero cabelludo y brinda un alivio revitalizante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Uso Multifuncional",
-        "text": "Un aliado imprescindible para el cuidado de cabello, cuerpo, cejas, barba y bigote."
-      },
-      {
-        "type": "heading",
-        "text": "¿Cómo Usarlo?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Rocia una pequeña cantidad en la palma de tu mano."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Aplica sobre el cabello o la piel limpia (puede ser seca o húmeda)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Masajea suavemente con movimientos circulares hasta su completa absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 4",
-        "text": "Úsalo diariamente para potenciar los resultados."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal Para"
-      },
-      {
-        "type": "bullet",
-        "lead": "Cabello",
-        "text": "Fortalecer, aportar brillo y controlar el frizz."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuerpo",
-        "text": "Humectar zonas secas y proteger contra el sol."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cejas, Barba y Bigote",
-        "text": "Estimular la densidad, nutrir y dar forma."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "Enriquecido con Aceite de Romero Natural"
-      },
-      {
-        "type": "heading",
-        "text": "Con Filtro Solar Integrado"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Ligera y No Grasosa"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Parabenos ni Siliconas"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Todo Tipo de Piel y Cabello"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "heading",
-        "text": "¡Nutre tu cabello, cuida tu piel y siéntete increíble cada día!"
-      }
-    ]
-  },
-  {
-    "id": 34,
-    "name": "Parches Vitamina C Bioaqua (80 parches)",
-    "price": 13900,
-    "category": "Piel",
-    "image": "images/real/34.jpg",
-    "slug": 34,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Hidrata, Protege y Calma",
-        "text": "Tu Mirada Más Fresca y Luminosa Cada Día"
-      },
-      {
-        "type": "p",
-        "text": "¿Notas tu mirada cansada, apagada o con signos de fatiga? Los Parches de Vitamina C y Colágeno Bioaqua son el tratamiento intensivo que la delicada zona de tus ojos necesita. Diseñados para brindar un choque instantáneo de hidratación y vitalidad, estos parches de gel descongestionan, iluminan y rejuvenecen tu mirada en cuestión de minutos."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación Profunda",
-        "text": "Aporta un extra de humedad a la delicada zona del contorno de ojos, suavizando la piel al instante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Escudo Antioxidante",
-        "text": "Forma una barrera protectora con Vitamina C que combate los radicales libres y previene el envejecimiento prematuro."
-      },
-      {
-        "type": "bullet",
-        "lead": "Efecto Calmante y Desinflamante",
-        "text": "Alivia la piel cansada, reduce notablemente bolsas e hinchazón y aporta una deliciosa sensación de frescura."
-      },
-      {
-        "type": "bullet",
-        "lead": "Disminuye Líneas de Expresión",
-        "text": "Su fórmula rica en colágeno ayuda a suavizar las finas líneas de expresión y signos visibles de fatiga."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ilumina y Revitaliza",
-        "text": "Devuelve la luminosidad natural, aclarando el tono de las ojeras para una mirada despierta y descansada."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal Para"
-      },
-      {
-        "type": "heading",
-        "text": "Ojos cansados o con fatiga por el uso de pantallas."
-      },
-      {
-        "type": "heading",
-        "text": "Presencia de líneas de expresión y patas de gallo."
-      },
-      {
-        "type": "heading",
-        "text": "Ojeras marcadas e hinchazón matutina."
-      },
-      {
-        "type": "heading",
-        "text": "Piel deshidratada o con falta de firmeza en el contorno de ojos."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlos"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Enriquecida con Vitamina C y Colágeno"
-      },
-      {
-        "type": "heading",
-        "text": "Textura en Gel de Absorción Rápida y Frescura Inmediata"
-      },
-      {
-        "type": "heading",
-        "text": "Aptos para Todo Tipo de Piel"
-      },
-      {
-        "type": "heading",
-        "text": "Presentación Rinde 80 Parches (40 Pares)"
-      },
-      {
-        "type": "heading",
-        "text": "Incluye Cuchara Espátula para una Aplicación Higiénica"
-      },
-      {
-        "type": "p",
-        "text": "¡Devuélvele la luz y la juventud a tu mirada con un tratamiento tipo spa desde la comodidad de tu hogar!"
-      }
-    ]
+    ],
+    "oldPrice": 10000,
+    "bw": true
   },
   {
     "id": 35,
     "name": "Parches de Colágeno Bioaqua",
-    "price": 14900,
+    "price": 16500,
     "category": "Piel",
     "image": "images/real/35.jpg",
     "slug": 35,
@@ -3289,989 +2313,15 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Transforma tu mirada y dale a tu piel el cuidado rejuvenecedor que merece hoy mismo!"
       }
-    ]
-  },
-  {
-    "id": 37,
-    "name": "Loción Corporal Iluminadora Sakura Sadoer",
-    "price": 11900,
-    "oldPrice": 14000,
-    "category": "Piel",
-    "image": "images/real/37.jpg",
-    "slug": 37,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Ilumina, Hidrata y Perfuma tu Piel con un Brillo Radiante"
-      },
-      {
-        "type": "p",
-        "text": "¿Quieres que tu piel luzca sedosa, hidratada y con un resplandor deslumbrante? La Loción Corporal Iluminadora Sakura de Sadoer está enriquecida con extractos florales y partículas iluminadoras que realzan tu belleza natural. Su textura suave deja la piel profundamente humectada, tersa y envuelta en un delicado aroma primaveral."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Luz y Destellos Sutiles",
-        "text": "Contiene delicadas micropartículas que reflejan la luz, realzando el brillo natural y radiante de tu piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación Profunda y Duradera",
-        "text": "Nutre de manera continua, evitando la resequedad y dejando una textura ultrasuave."
-      },
-      {
-        "type": "bullet",
-        "lead": "Piel Tersa y Sedosa",
-        "text": "Se absorbe rápidamente sin dejar sensación grasosa o pegajosa."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fragancia Floral Encantadora",
-        "text": "Delicado aroma a flor de cerezo (Sakura) que perdura a lo largo del día."
-      },
-      {
-        "type": "bullet",
-        "lead": "Apta para Todo Tipo de Piel",
-        "text": "Formula suave e ideal para lucir en hombros, escote, brazos y piernas."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Aplica diariamente sobre la piel limpia y seca."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Distribuye mediante suaves masajes circulares hasta su completa absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Para un brillo más intenso en eventos o salidas, aplica una capa adicional en zonas clave como clavículas y piernas."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Ligera y de Rápida Absorción"
-      },
-      {
-        "type": "heading",
-        "text": "Aroma Floral Elegante y Duradero"
-      },
-      {
-        "type": "heading",
-        "text": "Partículas Iluminadoras de Acabado Natural"
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para Uso Diario o Noches Especiales"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial (15% OFF)"
-      },
-      {
-        "type": "bullet",
-        "lead": "$11.900 COP (Antes",
-        "text": "$14.000 COP)"
-      },
-      {
-        "type": "heading",
-        "text": "¡Haz que tu piel brille con luz propia y deslumbre a todos a tu paso!"
-      }
-    ]
-  },
-  {
-    "id": 38,
-    "name": "Mantequillas Corporales (Coco / Maracuyá / Frutos Rojos / Mango)",
-    "price": 19900,
-    "category": "Cuerpo",
-    "image": "images/real/38.jpg",
-    "slug": 38,
-    "description": [
-      { "type": "p", "text": "¡Dale a tu piel la nutrición, el aroma y el brillo que se merece!" },
-      { "type": "p", "text": "¿Sueñas con una piel ultra suave, hidratada y con una fragancia deliciosa que te acompañe todo el día? Las Mantequillas Corporales Camilove son la combinación perfecta de cuidado natural, hidratación profunda y un sutil toque de destellos luminosos para realzar tu belleza radiantemente." },
-      { "type": "heading", "text": "Beneficios que amarás desde la primera aplicación" },
-      { "type": "bullet", "lead": "Hidratación Profunda", "text": "Nutre intensamente cada capa de tu piel, dejándola sedosa, suave y llena de vida." },
-      { "type": "bullet", "lead": "Aroma Irresistible", "text": "Deliciosas fragancias frutales y tropicales que perduran durante todo el día." },
-      { "type": "bullet", "lead": "Destellos Luminosos", "text": "Aporta un brillo sutil y elegante que resalta el tono natural de tu piel." },
-      { "type": "bullet", "lead": "Textura Cremosa de Rápida Absorción", "text": "Su fórmula ultraligera se desliza suavemente sin dejar sensación grasosa o pegajosa." },
-      { "type": "heading", "text": "Descubre tus aromas favoritos" },
-      { "type": "bullet", "lead": "Coco", "text": "Una caricia tropical ultra hidratante que envuelve tu cuerpo en frescura y suavidad." },
-      { "type": "bullet", "lead": "Maracuyá", "text": "Exótica y revitalizante, perfecta para llenar tu piel de energía y luminosidad." },
-      { "type": "bullet", "lead": "Frutos Rojos", "text": "Dulce, cautivadora y llena de antioxidantes para consentir tus sentidos." },
-      { "type": "bullet", "lead": "Mango", "text": "Una explosión jugosa y frutal que transforma tu rutina en un momento de relajación total." },
-      { "type": "heading", "text": "Por qué elegir Camilove" },
-      { "type": "bullet", "lead": "Cuidado consciente", "text": "Enfocado en amar lo natural." },
-      { "type": "bullet", "lead": "Diseñada para ti", "text": "Mantiene tu cuerpo hidratado, perfumado y radiante todos los días." },
-      { "type": "bullet", "lead": "Para todo tipo de piel", "text": "Apta para toda la familia." },
-      { "type": "p", "text": "¡Aprovecha nuestra promoción del mes! Consigue tu Mantequilla Corporal Camilove preferida a un precio irresistible. Llévala hoy por solo $19.900 COP y regálale a tu piel el cuidado que tanto se merece." }
-    ]
-  },
-  {
-    "id": 39,
-    "name": "Loción Corporal Nicotinamida Sadoer Marshmallow",
-    "price": 19900,
-    "oldPrice": 24000,
-    "category": "Piel",
-    "image": "images/real/39.jpg",
-    "slug": 39,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Piel Suave, Fresca y Radiante con un Toque Dulce y Delicioso"
-      },
-      {
-        "type": "p",
-        "text": "¿Buscas una hidratación profunda que transforme la textura de tu piel y te envuelva en un aroma irresistible? La Loción Corporal Nicotinamida Sadoer - Hidratante y Suavizante Marshmallow combina el poder aclarante y perfeccionador de la nicotinamida con el encanto dulce del marshmallow. Una experiencia sensorial que deja tu piel fresca, luminosa y delicadamente perfumada durante todo el día."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación Profunda de Larga Duración",
-        "text": "Mantiene la humedad natural de la piel desde la mañana hasta la noche."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tono Unificado y Luminoso",
-        "text": "La nicotinamida ayuda a atenuar manchas, unificar el tono y devolver el brillo natural."
-      },
-      {
-        "type": "bullet",
-        "lead": "Textura Suave y Sedosa",
-        "text": "Suaviza al instante, dejando la piel tersa al tacto sin sensación pesada."
-      },
-      {
-        "type": "bullet",
-        "lead": "Sensación de Frescura",
-        "text": "Aporta un alivio reconfortante y una sensación de limpieza duradera."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fragancia Adictiva a Marshmallow",
-        "text": "Un aroma dulce, delicado y envolvente que perdura en tu piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Ligera y de Rápida Absorción",
-        "text": "Se absorbe en segundos sin dejar residuo grasoso."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de Uso"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Aplica diariamente sobre la piel limpia y seca."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Distribuye de manera uniforme realizando suaves masajes circulares por todo el cuerpo hasta su completa absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Úsala después del baño para sellar la hidratación y disfrutar de su aroma todo el día."
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Enriquecida con Nicotinamida y Extracto de Marshmallow"
-      },
-      {
-        "type": "heading",
-        "text": "Sensación Refrescante y No Grasosa"
-      },
-      {
-        "type": "heading",
-        "text": "Presentación de 200 ml con Dispensador Práctico"
-      },
-      {
-        "type": "heading",
-        "text": "Apta para Todo Tipo de Piel"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial (Producto del Mes)"
-      },
-      {
-        "type": "bullet",
-        "lead": "$19.900 COP (Antes",
-        "text": "$24.000 COP)"
-      },
-      {
-        "type": "p",
-        "text": "¡Regálale a tu piel la suavidad, luminosidad y el aroma dulce que tanto merece!"
-      }
-    ]
-  },
-  {
-    "id": 40,
-    "name": "Kit Crema Depiladora Bioaqua",
-    "price": 16900,
-    "category": "Cuerpo",
-    "image": "images/real/40.jpg",
-    "slug": 40,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Piel Suave, Lisa y Sin Irritación",
-        "text": "La Depilación Perfecta en Casa"
-      },
-      {
-        "type": "p",
-        "text": "¿Cansada del dolor de la cera o de los cortes y la resequedad de la cuchilla? El Kit de Crema Depiladora Bioaqua es la combinación ideal para lograr una depilación fácil, rápida, efectiva y completamente indolora. Su sistema de dos pasos elimina el vello desde la superficie de forma delicada y luego reconforta la piel para un acabado sedoso y de larga duración."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Depilación Efectiva e Indolora",
-        "text": "Remueve el vello de manera rápida y sin causar dolor ni molestias."
-      },
-      {
-        "type": "bullet",
-        "lead": "Piel Suave y Lisa por Más Tiempo",
-        "text": "Deja la zona libre de vello con una textura aterciopelada que dura días."
-      },
-      {
-        "type": "bullet",
-        "lead": "Acción Hidratante y Calmante",
-        "text": "Incluye una crema reparadora posdepilatoria que alivia, refresca e hidrata profundamente."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Suave y Cuidadosa",
-        "text": "Formulada especialmente para cuidar tu piel, reduciendo el riesgo de rojeces."
-      },
-      {
-        "type": "bullet",
-        "lead": "Resultados Duraderos",
-        "text": "Disfruta de una piel impecable por más tiempo, con un crecimiento del vello más suave y sin irritaciones."
-      },
-      {
-        "type": "heading",
-        "text": "¿Cómo Funciona?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Aplica una capa uniforme de Crema Depiladora sobre la zona deseada hasta cubrir todo el vello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Deja actuar durante unos minutos y retira suavemente utilizando la espátula incluida."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Enjuaga con abundante agua y aplica la Crema Reparadora Calmante para dejar la piel suave, fresca e hidratada."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal Para Usar En"
-      },
-      {
-        "type": "heading",
-        "text": "Axilas"
-      },
-      {
-        "type": "heading",
-        "text": "Brazos"
-      },
-      {
-        "type": "heading",
-        "text": "Piernas"
-      },
-      {
-        "type": "heading",
-        "text": "Zona Bikini"
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Dolor y Sin Riesgo de Cortes"
-      },
-      {
-        "type": "heading",
-        "text": "Cero Irritación y Efecto Calmante Inmediato"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Todo Tipo de Piel (Incluso Sensibles)"
-      },
-      {
-        "type": "bullet",
-        "lead": "Kit Completo",
-        "text": "Crema Depiladora (80 g) + Crema Reparadora (40 g) + Espátula Aplicadora"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "p",
-        "text": "¡Despídete del vello y luce una piel suave, luminosa e irresistible con total confianza!"
-      }
-    ]
-  },
-  {
-    "id": 41,
-    "name": "Kit de Depilación Crema Aloe Vera Bioaqua",
-    "price": 17900,
-    "category": "Cuerpo",
-    "image": "images/real/41.jpg",
-    "slug": 41,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Depila, Humecta y Alivia",
-        "text": "Piel Suave y Sin Irritación en Solo Minutos"
-      },
-      {
-        "type": "p",
-        "text": "¿Buscas una solución práctica y gentil para eliminar el vello indeseado? El Kit de Depilación Crema Bioaqua Aloe Vera reúne todo lo que necesitas en una sola caja. Su fórmula enriquecida con Aloe Vera natural disuelve el vello eficazmente mientras calma e hidrata la piel, dejándola con un acabado sedoso, fresco y libre de enrojecimiento."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Depilación Rápida e Indolora",
-        "text": "Disuelve y elimina el vello fácilmente sin molestias, tirones ni irritaciones."
-      },
-      {
-        "type": "bullet",
-        "lead": "Humectación Profunda",
-        "text": "Gracias al extracto de Aloe Vera, mantiene la piel hidratada, suave y con un aspecto radiante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Acción Calmante Inmediata",
-        "text": "Alivia la piel tras la depilación, reduciendo el enrojecimiento y la sensación de ardor."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Delicada y Segura",
-        "text": "Especialmente diseñada para cuidar la piel, evitando cortes y agresiones."
-      },
-      {
-        "type": "bullet",
-        "lead": "Resultados Visibles al Instante",
-        "text": "Piel completamente libre de vello, aterciopelada y fresca en cuestión de minutos."
-      },
-      {
-        "type": "heading",
-        "text": "¿Cómo Funciona?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1 (Depila)",
-        "text": "Aplica la crema depiladora sobre la zona deseada hasta cubrir el vello completamente."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2 (Remueve)",
-        "text": "Deja actuar durante unos minutos para que la fórmula disuelva el vello. Retira suavemente utilizando una espátula."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3 (Alivia)",
-        "text": "Enjuaga con abundante agua y aplica la crema humectante/calmante para una piel fresca, suave e hidratada."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal Para Todo el Cuerpo"
-      },
-      {
-        "type": "heading",
-        "text": "Piernas"
-      },
-      {
-        "type": "heading",
-        "text": "Axilas"
-      },
-      {
-        "type": "heading",
-        "text": "Brazos"
-      },
-      {
-        "type": "heading",
-        "text": "Zona Bikini"
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirlo"
-      },
-      {
-        "type": "heading",
-        "text": "Con Aloe Vera Natural (98%)"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Dolor y Sin Cortes"
-      },
-      {
-        "type": "heading",
-        "text": "Anti-Irritación y Apto para Piel Sensible"
-      },
-      {
-        "type": "heading",
-        "text": "Kit Completo 2 en 1 (Crema Depiladora + Crema Reparadora)"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "p",
-        "text": "¡Consigue una piel irresistiblemente suave, hidratada y libre de vello desde la comodidad de tu hogar!"
-      }
-    ]
-  },
-  {
-    "id": 42,
-    "name": "Crema Depiladora Mango Extract",
-    "price": 7900,
-    "category": "Cuerpo",
-    "image": "images/real/42.jpg",
-    "slug": 42,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Texto para implementar",
-        "text": "Piel Suave, Libre de Vello y Siempre Hermosa"
-      },
-      {
-        "type": "p",
-        "text": "Disfruta de una depilación suave, efectiva y totalmente libre de dolor o irritación. La Crema Depiladora con Extracto de Mango Bioaqua está formulada para disolver el vello no deseado de forma rápida y delicada, mientras nutre e hidrata profundamente tu piel para dejarla con un tacto sedoso y radiante."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios que Enamoran"
-      },
-      {
-        "type": "bullet",
-        "lead": "Depilación Efectiva y Sin Dolor",
-        "text": "Elimina el vello de manera rápida, fácil y sin molestias ni tirones."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Nutritiva con Extracto de Mango",
-        "text": "Enriquecida con las propiedades naturales del mango para cuidar, proteger y suavizar la piel durante el proceso."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación y Nutrición Intensa",
-        "text": "Mantiene la piel tersa, humectada y llena de vida después de cada uso."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cero Irritación",
-        "text": "Fórmula suave y respetuosa con la piel, libre de irritaciones, cortes o enrojecimiento."
-      },
-      {
-        "type": "bullet",
-        "lead": "Resultados Duraderos",
-        "text": "Ayuda a retrasar el crecimiento del vello, permitiéndote disfrutar de una piel suave y uniforme por mucho más tiempo."
-      },
-      {
-        "type": "heading",
-        "text": "¿Cómo Usarla?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Aplica una capa uniforme de crema sobre la zona que deseas depilar hasta cubrir el vello por completo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Deja actuar entre 5 y 10 minutos (sin exceder el tiempo recomendado)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Retira la crema suavemente con una espátula o un paño húmedo en sentido contrario al crecimiento del vello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 4",
-        "text": "Enjuaga con abundante agua tibia y seca delicadamente."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para Todo Tipo de Piel"
-      },
-      {
-        "type": "heading",
-        "text": "Piel Sensible"
-      },
-      {
-        "type": "heading",
-        "text": "Piel Normal"
-      },
-      {
-        "type": "heading",
-        "text": "Piel Seca"
-      },
-      {
-        "type": "heading",
-        "text": "Piel Mixta"
-      },
-      {
-        "type": "heading",
-        "text": "Razones para Elegirla"
-      },
-      {
-        "type": "heading",
-        "text": "Con Extracto Natural de Mango"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Delicada y Nutritiva"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Dolor, Sin Cortes, Sin Manchas"
-      },
-      {
-        "type": "heading",
-        "text": "Presentación Práctica de 80 g (2.82 oz)"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "p",
-        "text": "¡Haz que tu rutina de cuidado personal sea rápida, agradable y perfecta con la suavidad del mango!"
-      }
-    ]
-  },
-  {
-    "id": 43,
-    "name": "Mascarillas Puntos Negros Bioaqua",
-    "price": 7900,
-    "category": "Piel",
-    "image": "images/productos/page_043.jpg",
-    "slug": 43,
-    "description": [
-      {
-        "type": "p",
-        "text": "Limpieza Profunda para una Piel Más Limpia, Suave y Libre de Puntos Negros"
-      },
-      {
-        "type": "p",
-        "text": "¿Poros obstruidos o imperfecciones en la zona T? Regálale a tu rostro una verdadera purificación con la Mascarilla y Limpiador Bioaqua Rice Raw Pulp. Formulada con extracto natural de arroz, esta mascarilla ayuda a absorber impurezas, desintoxicar la piel y remover de manera efectiva los puntos negros en nariz, frente y mentón, revelando un cutis fresco, uniforme y radiante desde el primer uso."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Elimina Puntos Negros",
-        "text": "Purifica profundamente los poros desde la raíz, ayudando a desobstruir la piel y a disminuir visiblemente la aparición de puntos negros."
-      },
-      {
-        "type": "bullet",
-        "lead": "Desintoxica y Equilibra",
-        "text": "Absorbe de manera eficaz el exceso de grasa, sebo acumulado y células muertas, dejando tu rostro libre de impurezas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Piel Más Limpia y Luminosa",
-        "text": "Su extracto natural de arroz unifica el tono, aporta suavidad e ilumina la piel apagada."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Suave y Segura",
-        "text": "Diseñada cuidadosamente sin ingredientes agresivos para evitar rojeces e irritaciones."
-      },
-      {
-        "type": "heading",
-        "text": "Zonas De Aplicación Ideal"
-      },
-      {
-        "type": "heading",
-        "text": "Nariz (Remoción focalizada de puntos negros)"
-      },
-      {
-        "type": "heading",
-        "text": "Frente (Control de grasa y suavidad)"
-      },
-      {
-        "type": "heading",
-        "text": "Mentón (Limpia imperfecciones y poros dilatados)"
-      },
-      {
-        "type": "heading",
-        "text": "Modos de Uso y Aplicación"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Lava tu rostro previamente con agua tibia para abrir los poros."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Aplica una capa uniforme del producto sobre las zonas con puntos negros (nariz, frente, mentón)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Deja actuar unos minutos según el tipo de mascarilla/banda para permitir que actúe sobre los poros."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 4",
-        "text": "Enjuaga o retira suavemente y finaliza con tu tónico o crema hidratante favorita."
-      },
-      {
-        "type": "heading",
-        "text": "Compromiso con Tu Piel"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Parabenos"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Alcohol"
-      },
-      {
-        "type": "heading",
-        "text": "No Testeado en Animales (Cruelty-Free)"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Suave Apta para Todo Tipo de Piel"
-      },
-      {
-        "type": "p",
-        "text": "¡Piel más limpia, confianza más fuerte! Transforma tu rutina diaria y luce un rostro sedoso y renovado."
-      }
-    ]
-  },
-  {
-    "id": 44,
-    "name": "Kit de Cepillos Antifriz (5 piezas)",
-    "price": 24900,
-    "category": "Cabello",
-    "image": "images/real/44.jpg",
-    "slug": 44,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Cabello Sin Frizz, Más Suave, Brillante y Saludable"
-      },
-      {
-        "type": "p",
-        "text": "Transforma tu rutina diaria de peinado y dale a tu melena el cuidado profesional que merece. El Kit de Cepillos Antifrizz Camilove está diseñado para desenredar sin tirones, definir cada fibra capilar y controlar el encrespamiento, logrando un acabado sedoso, manejable y lleno de vida."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Reduce el Frizz",
-        "text": "Diseñado con cerdas de alta precisión que eliminan la elasticidad estática y mantienen tu cabello disciplinado todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "Desenreda Sin Tirones",
-        "text": "Cerdas flexibles que se deslizan suavemente a través de nudos y enredos sin reventar las hebras ni causar dolor."
-      },
-      {
-        "type": "bullet",
-        "lead": "Estimula el Cuero Cabelludo",
-        "text": "Sus puntas redondeadas ofrecen un suave masaje que estimula la circulación sanguínea y favorece un crecimiento fuerte y sano."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuida y Protege la Fibra Capilar",
-        "text": "Minimiza el quiebre y la horquilla, preservando la hidratación y textura natural de tu cabello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Máxima Suavidad y Manejabilidad",
-        "text": "Consigue un acabado sedoso, brillante y listo para cualquier peinado en cuestión de minutos."
-      },
-      {
-        "type": "heading",
-        "text": "¿Qué Incluye el Kit?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Cepillo Esqueleto Ventilado",
-        "text": "Ideal para un secado rápido con secador y desenredo fluido."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cepillo Definidor / Masajeador",
-        "text": "Diseñado para flexionar con la forma de la cabeza y definir rulos o peinados pulidos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Peine de Cola de Ratón",
-        "text": "Perfecto para hacer particiones precisas y separar secciones de cabello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cepillo Dual de Bordes y Baby Hairs",
-        "text": "Ideal para pulir los cabellos rebeldes de la frente y cejas con total precisión."
-      },
-      {
-        "type": "bullet",
-        "lead": "Peine de Dientes Anchos",
-        "text": "Perfecto para peinar el cabello húmedo o aplicar mascarillas uniformemente."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para Todo Tipo de Cabello"
-      },
-      {
-        "type": "heading",
-        "text": "Cabello liso, ondulado, rizado o afro."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para uso en seco o húmedo."
-      },
-      {
-        "type": "p",
-        "text": "¡Súper Oferta Especial! Por compras superiores a $100.000 COP en nuestra tienda, ¡el kit te queda en solo $21.000 COP!"
-      },
-      {
-        "type": "heading",
-        "text": "Camilove - Belleza que se siente, confianza que te acompaña."
-      }
-    ]
-  },
-  {
-    "id": 45,
-    "name": "Shampoo Seco Disaar",
-    "price": 18900,
-    "category": "Cabello",
-    "image": "images/real/45.jpg",
-    "slug": 45,
-    "description": [
-      {
-        "type": "p",
-        "text": "¿Días ajetreados, viajes o poco tiempo para lavar tu cabello? Luche un cabello impecable, fresco y con volumen radiante en cuestión de segundos y sin usar agua. Nuestra fórmula ligera absorbe el exceso de grasa al instante, revitalizando tu melena con deliciosos aromas frutales que te acompañarán durante todo el día."
-      },
-      {
-        "type": "heading",
-        "text": "¿Por qué te encantará?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpieza e higienización inmediata",
-        "text": "Absorbe la grasa del cuero cabelludo y elimina los malos olores al instante."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ahorra tiempo valioso",
-        "text": "La solución perfecta para días ocupados, después del gimnasio o cuando estás fuera de casa."
-      },
-      {
-        "type": "bullet",
-        "lead": "Más volumen y textura",
-        "text": "Aporta cuerpo y movimiento desde la raíz para un look lleno de vida sin apelmazar."
-      },
-      {
-        "type": "bullet",
-        "lead": "Sin residuos blancos",
-        "text": "Su fórmula ligera y transparente no deja rastros ni sensación pesada."
-      },
-      {
-        "type": "heading",
-        "text": "Modo de uso (¡Solo 4 pasos!)"
-      },
-      {
-        "type": "bullet",
-        "lead": "Agita",
-        "text": "Agita bien el envase antes de usar."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Rocía a una distancia de 20 a 30 cm sobre el cuero cabelludo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajea",
-        "text": "Masajea suavemente con la yema de tus dedos y deja actuar de 1 a 2 minutos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cepilla",
-        "text": "Peina tu cabello para eliminar cualquier exceso ¡y listo!"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "heading",
-        "text": "¡Tu aliado perfecto para un cabello increíble todos los días!"
-      },
-      {
-        "type": "p",
-        "text": "⚠️ ¡Aprovecha! Promoción por tiempo limitado. Lleva tu aroma preferido antes de que se agoten."
-      }
-    ]
-  },
-  {
-    "id": 46,
-    "name": "Bálsamo de Miel Premium",
-    "price": 13900,
-    "category": "Piel",
-    "image": "images/real/46.jpg",
-    "slug": 46,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Nutre, Repara y Devuelve la Suavidad Natural a Tu Piel"
-      },
-      {
-        "type": "p",
-        "text": "Dile adiós a la resequedad extrema y dale a tu piel el alivio inmediato que necesita. El Bálsamo de Miel Premium Whipped Tallow &amp; Honey combina la fuerza ultra nutritiva del sebo batido con la pureza de la miel para restaurar, reparar y proteger la barrera cutánea desde la primera aplicación. Una experiencia de hidratación profunda que transforma la piel agrietada en una textura sedosa, flexible y saludable."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Reparación Profunda",
-        "text": "Restaura la barrera natural de la piel y ayuda a sanar la resequedad intensa desde la primera aplicación."
-      },
-      {
-        "type": "bullet",
-        "lead": "Labios Suaves y Rellenos",
-        "text": "Hidrata intensamente, elimina la descamación y deja los labios visiblemente más saludables y sedosos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Nutrición Intensa y Duradera",
-        "text": "La mezcla perfecta de miel pura y sebo batido nutre a profundidad, devolviendo la elasticidad y suavidad perdida."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ideal para Zonas Secas",
-        "text": "Perfecto para codos, rodillas, talones, nudillos o cualquier área agrietada y áspera."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ingredientes Naturales",
-        "text": "Fórmula rica, cremosa y segura para toda la familia, libre de químicos agresivos."
-      },
-      {
-        "type": "heading",
-        "text": "Zonas de Uso"
-      },
-      {
-        "type": "bullet",
-        "lead": "Labios",
-        "text": "Mantiene una hidratación continua y libre de cueritos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Codos y Rodillas",
-        "text": "Suaviza zonas de alta fricción y aspereza."
-      },
-      {
-        "type": "bullet",
-        "lead": "Talones y Manos",
-        "text": "Repara la piel agrietada por resequedad severa."
-      },
-      {
-        "type": "heading",
-        "text": "¿Cómo Usarlo?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 1",
-        "text": "Toma una pequeña cantidad de bálsamo con la yema de los dedos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 2",
-        "text": "Aplica directamente sobre los labios o da un suave masaje en codos, rodillas, talones o zonas resecas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Paso 3",
-        "text": "Úsalo a diario, de día o de noche, para mantener la piel protegida, nutrida y radiante."
-      },
-      {
-        "type": "heading",
-        "text": "Calidad que Protege a Tu Familia"
-      },
-      {
-        "type": "heading",
-        "text": "Textura Cremosa e Incomparable"
-      },
-      {
-        "type": "heading",
-        "text": "Hidratación Prolongada de 24 Horas"
-      },
-      {
-        "type": "heading",
-        "text": "Sin Parabenos ni Químicos Agresivos"
-      },
-      {
-        "type": "heading",
-        "text": "No Testeado en Animales (Cruelty-Free)"
-      },
-      {
-        "type": "heading",
-        "text": "Apto para Toda la Familia"
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Especial"
-      },
-      {
-        "type": "p",
-        "text": "¡Un toque de miel, un mundo de suavidad! Restaura tu piel con el cuidado natural que se merece."
-      }
-    ]
+    ],
+    "oldPrice": 18000,
+    "bw": true
   },
   {
     "id": 47,
     "name": "Exfoliante Facial Detox Sal Rosada Sadoer",
-    "price": 11900,
-    "oldPrice": 16000,
+    "price": 12900,
+    "oldPrice": 14000,
     "category": "Piel",
     "image": "images/real/47.jpg",
     "slug": 47,
@@ -4389,230 +2439,8 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Detoxifica tu piel, revela tu mejor versión! Limpia, exfolia, renueva y brilla."
       }
-    ]
-  },
-  {
-    "id": 48,
-    "name": "Crema Dental Ultra White",
-    "price": 6500,
-    "category": "Cuidado Personal",
-    "image": "images/real/48.jpg",
-    "slug": 48,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Descubre el poder natural de una sonrisa impecable y radiante"
-      },
-      {
-        "type": "p",
-        "text": "¿Quieres lucir una sonrisa más blanca, sana y llena de frescura sin recurrir a químicos agresivos? Camilove Ultra White combina lo mejor de la ciencia bucal avanzada con las bondades antioxidantes del extracto natural de granada. Diseñada para cuidar la salud de tu boca mientras devuelve el tono blanco natural a tus dientes."
-      },
-      {
-        "type": "heading",
-        "text": "✨ ¿Por qué te encantará Camilove Ultra White?"
-      },
-      {
-        "type": "bullet",
-        "lead": "🦷 Blanqueamiento Natural y Efectivo",
-        "text": "Su fórmula avanzada ayuda a remover de forma suave las manchas superficiales causadas por el café, té o alimentos, devolviendo el brillo natural a tus dientes sin dañar el esmalte."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Frescura Duradera y Deliciosa",
-        "text": "Sorpréndete con el delicioso e innovador sabor a granada que elimina el mal aliento y deja una sensación de limpieza profunda durante todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Protección Integral 360°",
-        "text": "Fortalece el esmalte dental, ayuda a prevenir la formación de caries y cuida las encías sensibles de toda tu familia."
-      },
-      {
-        "type": "bullet",
-        "lead": "🧼 Limpieza Profunda e Higiénica",
-        "text": "Elimina eficazmente la placa bacteriana y los residuos, asegurando una higiene oral completa desde la primera cepillada."
-      },
-      {
-        "type": "heading",
-        "text": "💖 6 Beneficios que tu sonrisa notará día a día:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Efecto Blanqueador",
-        "text": "Dientes visiblemente más blancos y brillantes."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aliento Extra Fresco",
-        "text": "Sensación revitalizante e inigualable."
-      },
-      {
-        "type": "bullet",
-        "lead": "Prevención Activa de Caries",
-        "text": "Dientes más fuertes y protegidos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuidado de Encías",
-        "text": "Protege y calma encías sensibles."
-      },
-      {
-        "type": "bullet",
-        "lead": "Remoción de Manchas",
-        "text": "Elimina pigmentaciones acumuladas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Segura y Familiar",
-        "text": "Uso diario garantizado para todos en el hogar."
-      },
-      {
-        "type": "heading",
-        "text": "📋 Características Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Ingrediente Estrella",
-        "text": "Extracto natural de Granada y semillas de chía."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula",
-        "text": "Avanzada, segura y libre de abrasivos dañinos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Uso Recomendado",
-        "text": "Diario (2 a 3 veces al día)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Público",
-        "text": "Ideal para toda la familia."
-      },
-      {
-        "type": "p",
-        "text": "🛒 ¡Haz tu pedido hoy y transforma tu rutina diaria en un ritual de belleza y frescura!"
-      }
-    ]
-  },
-  {
-    "id": 49,
-    "name": "Snake Venom Contorno de Ojos Bioaqua",
-    "price": 11900,
-    "category": "Piel",
-    "image": "images/real/49.jpg",
-    "slug": 49,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Texto a incorporar",
-        "text": "✨ Snake Venom – Contorno de Ojos Reductor de Ojeras por Bioaqua"
-      },
-      {
-        "type": "bullet",
-        "lead": "Revitaliza tu mirada",
-        "text": "más joven, descansada y luminosa desde los primeros días"
-      },
-      {
-        "type": "p",
-        "text": "¿Cansada de lucir una mirada fatigada, con ojeras profundas o líneas de expresión marcadas? Descubre el poder de la cosmetología avanzada con el Contorno de Ojos Snake Venom de Bioaqua. Su fórmula concentrada actúa como un \"botox natural\" gracias al péptido sintético de veneno de serpiente, devolviéndole a tu mirada la firmeza, juventud y vitalidad que se merece."
-      },
-      {
-        "type": "heading",
-        "text": "💖 ¿Por qué te enamorará este contorno de ojos?"
-      },
-      {
-        "type": "bullet",
-        "lead": "👁️ Adiós a las Ojeras y Bolsas de Cansancio",
-        "text": "Disminuye visiblemente el tono oscuro de las ojeras y descongestiona la hinchazón matutina para una mirada fresca y despierta al instante."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Efecto Alisador Anti-Arrugas",
-        "text": "Atenúa de forma progresiva las líneas finas de expresión y las llamadas \"patas de gallo\", aportando un efecto tensor suave y terso."
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación y Nutrición Profunda (24 Horas)",
-        "text": "Penetra en las capas más profundas de la piel sensible alrededor de los ojos, reforzando la barrera cutánea y mejorando su elasticidad natural."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌸 Desinflama y Calma",
-        "text": "Su textura ligera y fórmula calmante reconfortan la piel delicada, reduciendo la sensibilidad e inflamación."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Péptido de Veneno de Serpiente",
-        "text": "Ingrediente estrella que ayuda a relajar las micro-tensiones musculares faciales, suavizando la apariencia de las arrugas de expresión."
-      },
-      {
-        "type": "bullet",
-        "lead": "Complejo Hidratante Intensivo",
-        "text": "Aporta humedad duradera y elasticidad, dejando la piel visiblemente suave y radiante."
-      },
-      {
-        "type": "heading",
-        "text": "🌟 Beneficios Principales"
-      },
-      {
-        "type": "heading",
-        "text": "✅ Efecto visible desde los primeros días de uso."
-      },
-      {
-        "type": "heading",
-        "text": "✅ Hidratación prolongada por 24 horas."
-      },
-      {
-        "type": "heading",
-        "text": "✅ Apto para todo tipo de piel (fórmula suave que no irrita)."
-      },
-      {
-        "type": "heading",
-        "text": "✅ Sin Parabenos | Sin Siliconas | No Testeado en Animales."
-      },
-      {
-        "type": "heading",
-        "text": "✅ Uso diario recomendado (día y noche)."
-      },
-      {
-        "type": "heading",
-        "text": "💆‍♀️ ¿Cómo usarlo en tu rutina diaria?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia",
-        "text": "Lava tu rostro suavemente y sécalo con toquecitos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Toma una pequeña cantidad",
-        "text": "Utiliza preferiblemente la yema del dedo anular (el dedo con menor fuerza)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Distribuye el producto mediante pequeños toques suaves alrededor del hueso orbital."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajea",
-        "text": "Realiza un ligero masaje circular de adentro hacia afuera hasta su completa absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica mañana y noche",
-        "text": "Para obtener máximos resultados, incorpóralo en tu rutina AM y PM."
-      },
-      {
-        "type": "p",
-        "text": "🛒 ¡Transforma tu mirada hoy mismo y luce un contorno de ojos más terso, fresco y radiante!"
-      }
-    ]
+    ],
+    "bw": true
   },
   {
     "id": 50,
@@ -4622,138 +2450,39 @@ window.CAMILOVE_PRODUCTS = [
     "image": "images/real/50.jpg",
     "slug": 50,
     "description": [
-      { "type": "p", "text": "Ilumina tu piel al instante con la Mascarilla en Velo Vitamina C. Su fórmula ligera hidrata en profundidad, unifica el tono y deja tu rostro fresco, suave y con un brillo saludable desde el primer uso." },
-      { "type": "heading", "text": "Beneficios" },
-      { "type": "bullet", "lead": "Ilumina", "text": "Aporta luminosidad inmediata y unifica el tono de la piel." },
-      { "type": "bullet", "lead": "Hidrata", "text": "Deja la piel suave, fresca y visiblemente más tersa." },
-      { "type": "bullet", "lead": "Fácil de usar", "text": "Aplica sobre el rostro limpio, deja actuar 15-20 minutos y masajea el sérum restante." },
-      { "type": "p", "text": "Ideal para darle a tu piel un boost de frescura antes de un evento, o como parte de tu rutina semanal de cuidado facial." }
-    ]
-  },
-  {
-    "id": 51,
-    "name": "Mascarilla Facial Rose Hyaluronic Acid",
-    "price": 1900,
-    "category": "Piel",
-    "image": "images/real/51.jpg",
-    "slug": 51,
-    "description": [
+      {
+        "type": "p",
+        "text": "Ilumina tu piel al instante con la Mascarilla en Velo Vitamina C. Su fórmula ligera hidrata en profundidad, unifica el tono y deja tu rostro fresco, suave y con un brillo saludable desde el primer uso."
+      },
       {
         "type": "heading",
-        "text": "¡Hidratación Profunda, Suavidad y Vitalidad Instantánea!"
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Ilumina",
+        "text": "Aporta luminosidad inmediata y unifica el tono de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata",
+        "text": "Deja la piel suave, fresca y visiblemente más tersa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fácil de usar",
+        "text": "Aplica sobre el rostro limpio, deja actuar 15-20 minutos y masajea el sérum restante."
       },
       {
         "type": "p",
-        "text": "¿Buscas una solución para tu piel cansada, apagada y deshidratada? ¡Camilove te trae la respuesta! Nuestra Mascarilla Facial con Extracto de Rosas y Ácido Hialurónico es tu mejor aliada para lograr una tez impecable y rejuvenecida. Esta innovadora fórmula, enriquecida con los mejores ingredientes de la naturaleza, actúa de manera efectiva para devolverle a tu rostro la frescura, luminosidad y salud que se merece."
-      },
-      {
-        "type": "p",
-        "text": "¡No dejes pasar esta oportunidad única de cuidar tu piel a un precio increíble!"
-      },
-      {
-        "type": "heading",
-        "text": "✨ ¿Por Qué Te Encantará?"
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación Profunda",
-        "text": "El Ácido Hialurónico, un poderoso imán para el agua, retiene la humedad en la piel, manteniéndola increíblemente suave, flexible y joven por más tiempo."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌹 Ilumina y Revitaliza",
-        "text": "El extracto de rosas es un potente ingrediente que no solo aporta frescura, sino que también estimula la renovación celular, ilumina tu rostro y unifica el tono de la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "💖 Suaviza y Calma",
-        "text": "Dile adiós a la sensación de tirantez e irritación. Nuestra mascarilla calma la piel cansada y estresada, ofreciéndote un alivio instantáneo y una sensación de confort inigualable."
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Poder Antioxidante y Anti-Edad",
-        "text": "Los antioxidantes presentes en el extracto de rosas protegen tu piel de los dañinos radicales libres, previniendo el envejecimiento prematuro y mejorando la elasticidad."
-      },
-      {
-        "type": "heading",
-        "text": "👩‍🔬 Ingredientes Clave"
-      },
-      {
-        "type": "bullet",
-        "lead": "Extracto de Rosas",
-        "text": "Rico en antioxidantes y vitaminas que revitalizan, iluminan y calman la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ácido Hialurónico",
-        "text": "Hidrata profundamente, mejora la elasticidad y ayuda a mantener la piel firme y saludable."
-      },
-      {
-        "type": "heading",
-        "text": "🛁 ¿Cómo Usarla en Tu Rutina Diaria?"
-      },
-      {
-        "type": "heading",
-        "text": "Es tan fácil como 1, 2, 3... ¡y 4!"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia y Seca Tu Rostro",
-        "text": "Comienza con una limpieza facial profunda para asegurar que los ingredientes activos se absorban de manera óptima."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica la Mascarilla",
-        "text": "Despliega la mascarilla con cuidado y colócala sobre tu rostro, ajustándola suavemente para que se adapte a tus contornos faciales."
-      },
-      {
-        "type": "bullet",
-        "lead": "Relájate y Disfruta",
-        "text": "Déjala actuar durante 15 a 20 minutos, tiempo ideal para que los ingredientes penetren profundamente en la piel. ¡Aprovecha para relajarte!"
-      },
-      {
-        "type": "bullet",
-        "lead": "Retira y Masajea",
-        "text": "Retira la mascarilla con suavidad y masajea el exceso de esencia sobre tu rostro y cuello hasta que se absorba completamente. ¡No enjuagues!"
-      },
-      {
-        "type": "heading",
-        "text": "🌱 Nuestro Compromiso Con la Naturaleza"
-      },
-      {
-        "type": "bullet",
-        "lead": "Sin Parabenos",
-        "text": "Fórmula libre de conservantes artificiales dañinos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Sin Siliconas",
-        "text": "Textura ligera y transpirable que no obstruye los poros."
-      },
-      {
-        "type": "bullet",
-        "lead": "No Testeado en Animales",
-        "text": "Cuidamos de los animales y del medio ambiente."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuidado que se Siente",
-        "text": "Ingredientes naturales que miman tu piel."
-      },
-      {
-        "type": "p",
-        "text": "¡Transforma Tu Piel con Camilove y Descubre el Poder de la Belleza Natural!"
-      },
-      {
-        "type": "heading",
-        "text": "[¡Comprar Ahora!] por solo 1.900"
+        "text": "Ideal para darle a tu piel un boost de frescura antes de un evento, o como parte de tu rutina semanal de cuidado facial."
       }
     ]
   },
   {
     "id": 52,
     "name": "Mascarilla Facial Rice Raw Pulp",
-    "price": 1900,
+    "price": 2500,
     "category": "Piel",
     "image": "images/real/52.jpg",
     "slug": 52,
@@ -4836,437 +2565,9 @@ window.CAMILOVE_PRODUCTS = [
     ]
   },
   {
-    "id": 54,
-    "name": "Suero Facial Antiacné Pure Skin",
-    "price": 11900,
-    "category": "Piel",
-    "image": "images/real/54.jpg",
-    "slug": 54,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Purifica, equilibra y renueva tu piel todos los días"
-      },
-      {
-        "type": "p",
-        "text": "Consigue una piel visiblemente más limpia, fresca y saludable con el Suero Facial Antiacné Pure Skin de Bioaqua. Su fórmula avanzada está diseñada para combatir las imperfecciones desde la raíz, regulando el exceso de grasa y restaurando la textura natural del rostro sin causar resequedad ni irritación."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu piel:"
-      },
-      {
-        "type": "bullet",
-        "lead": "🎯 Combate el Acné desde la Raíz",
-        "text": "Reduce brotes, granitos y espinillas existentes mientras ayuda a prevenir la aparición de nuevas imperfecciones."
-      },
-      {
-        "type": "bullet",
-        "lead": "🧼 Purifica y Desintoxica",
-        "text": "Limpia los poros a profundidad, eliminando las impurezas acumuladas y el exceso de sebo para un acabado mate y fresco."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Calma y Reduce la Inflamación",
-        "text": "Disminuye el enrojecimiento y alivia al instante la piel sensibilizada o irritada por el acné."
-      },
-      {
-        "type": "bullet",
-        "lead": "⚖️ Equilibra la Producción de Grasa",
-        "text": "Regula los niveles de sebo a lo largo del día para mantener el rostro libre de brillos indeseados."
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Mejora la Textura y el Tono",
-        "text": "Atenúa progresivamente las marcas dejadas por el acné, unificando el tono para una apariencia suave, uniforme y luminosa."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Ácido Salicílico",
-        "text": "Penetramos y limpiamos los poros en profundidad para combatir directamente las imperfecciones."
-      },
-      {
-        "type": "bullet",
-        "lead": "Niacinamida",
-        "text": "Ayuda a reducir la inflamación, mejora la textura cutánea y minimiza la apariencia de marcas tras los brotes."
-      },
-      {
-        "type": "bullet",
-        "lead": "Extractos Naturales",
-        "text": "Complejo vegetal que calma, purifica y protege la barrera natural de la piel."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia",
-        "text": "Lava y seca tu rostro adecuadamente."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Coloca de 2 a 3 gotas del suero directamente sobre la palma de tu mano o rostro."
-      },
-      {
-        "type": "bullet",
-        "lead": "Distribuye",
-        "text": "Masajea suavemente con yemas de los dedos hasta su total absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Frecuencia",
-        "text": "Úsalo día y noche para maximizar sus resultados."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "p",
-        "text": "Textura ligera de rápida absorción (sin sensación grasosa ni pegajosa)."
-      },
-      {
-        "type": "bullet",
-        "lead": "No comedogénico",
-        "text": "No obstruye los poros."
-      },
-      {
-        "type": "heading",
-        "text": "Sin parabenos ni alcohol irritante."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para piel grasa, mixta, sensible y con tendencia al acné."
-      }
-    ]
-  },
-  {
-    "id": 55,
-    "name": "Sérum Crece Pestañas Bioaqua",
-    "price": 10500,
-    "category": "Piel",
-    "image": "images/real/55.jpg",
-    "slug": 55,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Pestañas más largas, fuertes y naturalmente bellas"
-      },
-      {
-        "type": "p",
-        "text": "Eleva tu mirada al máximo y luce un marco deslumbrante con el Sérum Crece Pestañas Bioaqua. Diseñado para fortalecer las pestañas débiles y estimular su crecimiento natural desde el folículo, esta fórmula avanzada te brinda densidad, volumen y elegancia en cada aplicación."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu belleza:"
-      },
-      {
-        "type": "bullet",
-        "lead": "👁️ Estimula el Crecimiento Natural",
-        "text": "Nutre intensamente para favorecer la aparición de pestañas significativamente más largas, tupidas y con cuerpo."
-      },
-      {
-        "type": "bullet",
-        "lead": "💪 Fortalece desde la Raíz",
-        "text": "Refuerza los folículos pilosos evitando la caída prematura y el quiebre de las pestañas."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Nutre e Hidrata",
-        "text": "Mejora la elasticidad natural, dejando las pestañas con un aspecto suave, flexible y brillante."
-      },
-      {
-        "type": "bullet",
-        "lead": "✍️ Aplicación Fácil y Precisa",
-        "text": "Su aplicador de alta precisión permite depositar el producto exactamente sobre la línea de las pestañas sin causar molestias."
-      },
-      {
-        "type": "bullet",
-        "lead": "🔄 Uso Versátil",
-        "text": "Funciona perfectamente no solo en pestañas, sino también en cejas para rellenar espacios y promover una mayor densidad."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Activos Naturales Estimulantes",
-        "text": "Complejo nutritivo que revitaliza el folículo y promueve el desarrollo capilar."
-      },
-      {
-        "type": "bullet",
-        "lead": "Componentes Hidratantes Avanzados",
-        "text": "Nutren las fibras capilares para evitar la sequedad y fortalecer la estructura de cada pestaña."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia",
-        "text": "Asegúrate de que el rostro y la zona de los ojos estén completamente limpios y secos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Desliza el aplicador con cuidado sobre la base de las pestañas superiores (como si trazaras un delineador)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Amplía (Opcional)",
-        "text": "Aplica en la base de las pestañas inferiores y sobre las cejas si buscas mayor volumen."
-      },
-      {
-        "type": "bullet",
-        "lead": "Frecuencia",
-        "text": "Úsalo diariamente, preferiblemente por la noche, para obtener resultados óptimos."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula avanzada de rápida absorción."
-      },
-      {
-        "type": "heading",
-        "text": "Libre de parabenos y sulfatos."
-      },
-      {
-        "type": "heading",
-        "text": "Resultados visibles con uso constante."
-      }
-    ]
-  },
-  {
-    "id": 56,
-    "name": "Parches Labiales Bioaqua",
-    "price": 1900,
-    "category": "Piel",
-    "image": "images/real/56.jpg",
-    "slug": 56,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Hidrata, suaviza y repara tus labios al instante"
-      },
-      {
-        "type": "p",
-        "text": "Devuélvele la vitalidad, la frescura y la jugosidad a tu sonrisa con los Parches Labiales de Camilove y Bioaqua. Diseñados especialmente para restaurar la piel delicada de la zona labial, estos parches de hidrogel brindan un baño de nutrición intensa que transforma los labios secos o agrietados en una boca suave, rellena y profundamente hidratada desde el primer uso."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tus labios:"
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación Intensa",
-        "text": "Penetra las capas finas de la piel para devolver la humedad perdida y recuperar la elasticidad natural de tus labios."
-      },
-      {
-        "type": "bullet",
-        "lead": "💋 Repara y Nutre",
-        "text": "Calma el malestar causado por la sequedad y ayuda a regenerar los labios agrietados o escamosos."
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Apariencia Suave y Voluminosa",
-        "text": "Deja una textura tersa, sedosa y con un aspecto visiblemente más saludable y terso."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌸 Efecto Refrescante e Inmediato",
-        "text": "Su formato en parche se adhiere perfectamente brindando una sensación de confort, descanso y alivio instantáneo."
-      },
-      {
-        "type": "bullet",
-        "lead": "⏱️ Fácil e Ideal para tu Rutina",
-        "text": "Cómodos y prácticos de usar en cualquier momento de tu ritual de cuidado personal."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Esencia Nutritiva Concentrada",
-        "text": "Rico complejo hidratante que penetra eficazmente para restaurar la barrera protectora de la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Agentes Suavizantes",
-        "text": "Componentes acondicionadores que devuelven la flexibilidad y sedosidad natural a la boca."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia",
-        "text": "Lava y seca cuidadosamente el área de los labios."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Coloca el parche de hidrogel sobre tus labios asegurando un buen contacto."
-      },
-      {
-        "type": "bullet",
-        "lead": "Deja actuar",
-        "text": "Relájate y permite que absorba la fórmula durante 15 a 20 minutos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Finaliza",
-        "text": "Retira el parche y masajea delicadamente el exceso de esencia hasta su completa absorción."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Textura de hidrogel ultra refrescante."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para todo tipo de piel."
-      },
-      {
-        "type": "p",
-        "text": "Ideal para preparar los labios antes del maquillaje o como tratamiento reparador nocturno."
-      }
-    ]
-  },
-  {
-    "id": 57,
-    "name": "Steam Eye Mask - Máscara de Vapor Térmico",
-    "price": 2500,
-    "category": "Piel",
-    "image": "images/real/57.jpg",
-    "slug": 57,
-    "description": [
-      {
-        "type": "heading",
-        "text": "laja, alivia y transforma tu descanso"
-      },
-      {
-        "type": "p",
-        "text": "Regálale a tus ojos el descanso reparador que merecen con la Máscara de Vapor Térmico Steam Eye Mask de Camilove. Diseñada para liberar un calor suave y reconfortante al contacto con tu piel, esta máscara ayuda a liberar el estrés acumulado tras largas jornadas frente a pantallas, reduciendo la fatiga visual y promoviendo una relajación profunda."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu bienestar:"
-      },
-      {
-        "type": "bullet",
-        "lead": "♨️ Calor Terapéutico Reconfortante",
-        "text": "Se activa automáticamente con el calor facial, generando un vapor cálido que reconforta y relaja la zona ocular al instante."
-      },
-      {
-        "type": "bullet",
-        "lead": "💆‍♀️ Alivia y Previene la Fatiga",
-        "text": "Ayuda a mitigar la tensión acumulada, aliviando dolores de cabeza leves, migrañas y el cansancio de los ojos cansados."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌙 Mejora la Calidad del Sueño",
-        "text": "Favorece un descanso profundo y reparador, siendo el aliado perfecto para combatir el insomnio antes de dormir."
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidrata y Revitaliza",
-        "text": "El vapor delicado ayuda a hidratar suavemente el contorno de los ojos, devolviéndole la frescura a tu mirada."
-      },
-      {
-        "type": "heading",
-        "text": "🎨 3 Variedades Aromáticas:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Rosado (Rose Garden)",
-        "text": "Calma y delicadeza floral."
-      },
-      {
-        "type": "bullet",
-        "lead": "Amarillo (Bright Citrus)",
-        "text": "Frescura revitalizante y cítrica."
-      },
-      {
-        "type": "bullet",
-        "lead": "Azul Oscuro (Sweet Lavender)",
-        "text": "Relajación absoluta para conciliar el sueño."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Características del Producto:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Activación por Calor Facial",
-        "text": "Sin necesidad de microondas ni baterías; comienza a calentarse suavemente al colocarla."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aromaterapia Integrada",
-        "text": "Extractos aromáticos suaves que ayudan a calmar la mente y reducir el estrés."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Abre",
-        "text": "Retira la máscara de su empaque individual (comenzará a calentarse suavemente de forma automática)."
-      },
-      {
-        "type": "bullet",
-        "lead": "Coloca",
-        "text": "Ajusta la máscara sobre tus ojos cerrados adaptando las cintas detrás de tus orejas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Relájate",
-        "text": "Mantén la máscara puesta durante 20 minutos mientras disfrutas del calor térmico."
-      },
-      {
-        "type": "bullet",
-        "lead": "Disfruta",
-        "text": "Retírala y siente tu mirada completamente descansada y renovada."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Sin parabenos ni colorantes artificiales."
-      },
-      {
-        "type": "heading",
-        "text": "No testeado en animales."
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula segura, efectiva e ideal para uso diario o viajes."
-      }
-    ]
-  },
-  {
     "id": 58,
     "name": "Protector Solar Retinol Bioaqua",
-    "price": 10900,
+    "price": 12000,
     "category": "Piel",
     "image": "images/real/58.jpg",
     "slug": 58,
@@ -5376,12 +2677,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "Apto para todo tipo de piel (seca, mixta, grasa, sensible o con signos de edad)."
       }
-    ]
+    ],
+    "oldPrice": 13000,
+    "bw": true
   },
   {
     "id": 59,
     "name": "Bloqueador de Arroz Bioaqua FPS 50",
-    "price": 12900,
+    "price": 12000,
     "category": "Piel",
     "image": "images/real/59.jpg",
     "slug": 59,
@@ -5478,485 +2781,14 @@ window.CAMILOVE_PRODUCTS = [
         "lead": "Ideal para uso diario",
         "text": "En casa, en la oficina, al aire libre o durante actividades deportivas."
       }
-    ]
-  },
-  {
-    "id": 60,
-    "name": "Protector Solar Doble Efecto Haolika VIP",
-    "price": 20900,
-    "oldPrice": 28000,
-    "category": "Piel",
-    "image": "images/real/60.jpg",
-    "slug": 60,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Defiende, aclara y realza tu piel con una protección de lujo"
-      },
-      {
-        "type": "p",
-        "text": "Eleva tu rutina facial a un nivel superior de elegancia y eficacia con el Protector Solar Doble Efecto Haolika de Camilove. Este tratamiento premium combina una defensa solar de amplio espectro con una potente acción aclarante y unificante. Su fórmula avanzada resguarda tu piel contra el fotoenvejecimiento mientras transforma un tono apagado en un rostro suave, hidratado y radiante, sin aportar sensación grasosa."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu piel:"
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Protección Solar de Amplio Espectro",
-        "text": "Su filtro SPF50+ PA++++ resguarda eficazmente contra los rayos UVA y UVB, previniendo la aparición de manchas, arrugas y el daño solar acumulado."
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Efecto Aclarante y Unificante",
-        "text": "Enriquecido con activos perfeccionadores que ayudan a homogeneizar el tono de la piel y devolverle la luminosidad perdida."
-      },
-      {
-        "type": "bullet",
-        "lead": "🕊️ Textura Ligera Tipo Seda",
-        "text": "Ofrece una absorción rápida y una sensación fresca sin dejar residuos grasos ni película pegajosa."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌟 Acabado Luminoso y Terso",
-        "text": "Proporciona un brillo saludable y una textura suave, ideal para usar solo o como base de maquillaje de alta gama."
-      },
-      {
-        "type": "bullet",
-        "lead": "👑 Diseño y Presentación VIP",
-        "text": "Un envase elegante y sofisticado que destaca y luce en tu tocador."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Activos Aclarantes y Perfeccionadores",
-        "text": "Ingredientes orientados a atenuar la hiperpigmentación y revitalizar la piel opaca."
-      },
-      {
-        "type": "bullet",
-        "lead": "Filtros UV de Alta Eficacia (SPF50+ PA++++)",
-        "text": "Escudo protector de cobertura completa frente a la radiación solar."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia",
-        "text": "Aplica sobre la piel limpia y seca de tu rostro como último paso de tu rutina matutina."
-      },
-      {
-        "type": "bullet",
-        "lead": "Distribuye",
-        "text": "Presiona el dispensador y extiende suavemente sobre el rostro, cuello y escote hasta su total absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Replica",
-        "text": "Aplica nuevamente cada 2 o 3 horas durante el día para mantener la máxima protección solar."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Textura ultraligera y de rápida absorción."
-      },
-      {
-        "type": "heading",
-        "text": "Acabado sedoso sin sensación grasosa."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para todo tipo de piel."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para uso diario."
-      }
-    ]
-  },
-  {
-    "id": 61,
-    "name": "Protector Solar Premium SPF 50+",
-    "price": 19900,
-    "category": "Piel",
-    "image": "images/real/61.jpg",
-    "slug": 61,
-    "description": [
-      {
-        "type": "p",
-        "text": "Defensa avanzada y cuidado superior para una piel sana, joven y radiante"
-      },
-      {
-        "type": "p",
-        "text": "Transforma el cuidado diario de tu rostro con el Protector Solar Premium de Camilove. Formulado para ofrecer un verdadero escudo protector, este fotoprotector de alta gama resguarda tu piel contra la radiación solar y el envejecimiento prematuro, al mismo tiempo que aporta hidratación y nutrición profunda. Su textura ultraligera de absorción rápida se funde con la piel dejando un acabado luminoso, fresco y completamente natural."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu piel:"
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Protección Muy Alta",
-        "text": "Filtros de amplio espectro SPF 50+ PA++++ que bloquean eficazmente los rayos UVA y UVB, previniendo quemaduras, manchas y el fotoenvejecimiento."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Prevención Antiedad",
-        "text": "Combate activamente la aparición de arrugas, líneas finas y la pérdida de elasticidad provocadas por la exposición al sol."
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación y Confort Prolongado",
-        "text": "Nutre y fortalece la barrera cutánea, manteniendo la piel suave, fresca y flexible durante todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "💡 Acabado Ligero y Radiante",
-        "text": "Se absorbe al instante sin dejar sensación grasosa, residuos pegajosos ni efecto blanco."
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Fórmula Respetuosa",
-        "text": "Apta para todo tipo de pieles, incluso las sensibles. No comedogénica y perfecta para aplicar antes del maquillaje."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Filtros Solares de Amplio Espectro",
-        "text": "Protección avanzada contra la radiación UVA y UVB."
-      },
-      {
-        "type": "bullet",
-        "lead": "Extractos Naturales Calmantes",
-        "text": "Calman, hidratan y protegen la piel de las agresiones ambientales externas."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratantes y Antioxidantes",
-        "text": "Nutren en profundidad y neutralizan los radicales libres para preservar la juventud del rostro."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Utilízalo como el último paso de tu rutina matutina de cuidado facial."
-      },
-      {
-        "type": "bullet",
-        "lead": "Distribuye",
-        "text": "Toma una cantidad adecuada y distribúyela de manera uniforme sobre el rostro y el cuello."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajea",
-        "text": "Realiza un suave masaje hasta su completa absorción."
-      },
-      {
-        "type": "bullet",
-        "lead": "Protección constante",
-        "text": "Úsalo cada mañana (incluso en días nublados) y reatribúyelo cada 2 a 3 horas si estás expuesto directamente al sol."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Sin parabenos ni siliconas."
-      },
-      {
-        "type": "heading",
-        "text": "No testeado en animales (Cruelty-Free)."
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula suave, segura y no comedogénica."
-      },
-      {
-        "type": "heading",
-        "text": "Resistente al sudor y a las actividades diarias."
-      }
-    ]
-  },
-  {
-    "id": 63,
-    "name": "Protector Solar Kuromi para Niños",
-    "price": 14900,
-    "category": "Niños",
-    "image": "images/real/63.jpg",
-    "slug": 63,
-    "description": [
-      {
-        "type": "p",
-        "text": "Protege la piel sensible de los más pequeños mientras disfrutan de sus aventuras diarias. Nuestro Protector Solar Kuromi combina una alta protección solar con una fórmula suave, hipoalergénica y un divertido diseño de su personaje favorito que les encantará usar todos los días."
-      },
-      {
-        "type": "heading",
-        "text": "¿Por qué elegir el Protector Solar Kuromi?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Alta protección SPF 50+",
-        "text": "Escudo eficaz que protege contra los rayos UVA y UVB."
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula suave y segura",
-        "text": "Especialmente creada para la piel delicada de los niños, libre de irritantes."
-      },
-      {
-        "type": "bullet",
-        "lead": "Resistente al agua y al sudor",
-        "text": "Ideal para juegos al aire libre, días de playa o piscina."
-      },
-      {
-        "type": "bullet",
-        "lead": "Textura ligera y no grasosa",
-        "text": "Se absorbe rápidamente sin dejar sensación pegajosa ni rastros blancos."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidratación continua",
-        "text": "Mantiene la piel suave, protegida y saludable durante todo el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "Diseño práctico y divertido",
-        "text": "Tamaño compacto de 40 ml, perfecto para llevar en la mochila o bolso."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para cualquier ocasión"
-      },
-      {
-        "type": "heading",
-        "text": "Juegos al aire libre y parque"
-      },
-      {
-        "type": "heading",
-        "text": "Días de playa y vacaciones"
-      },
-      {
-        "type": "heading",
-        "text": "Paseos en familia"
-      },
-      {
-        "type": "heading",
-        "text": "Uso diario para el colegio o la escuela"
-      },
-      {
-        "type": "bullet",
-        "lead": "Contenido",
-        "text": "40 ml"
-      },
-      {
-        "type": "p",
-        "text": "¡Protección, diversión y cuidado para los que más amas! Haz tu pedido hoy mismo antes de que se agoten."
-      }
-    ]
-  },
-  {
-    "id": 64,
-    "name": "Labios Glossy con Diseño Osito (Kiss Bear Charm)",
-    "price": 14900,
-    "oldPrice": 20000,
-    "category": "Maquillaje",
-    "image": "images/real/64.jpg",
-    "slug": 64,
-    "description": [
-      {
-        "type": "p",
-        "text": "¡Dale a tus labios el brillo irresistible que se merecen con nuestro innovador Brillo Lip Gloss Bear Charm! Este encantador gloss no solo realza tu belleza natural, sino que también ofrece una hidratación profunda y una dulzura inigualable en un solo producto. Su diseño adorable de osito y su práctico llavero lo convierten en el accesorio perfecto para llevar la dulzura contigo a todas partes."
-      },
-      {
-        "type": "heading",
-        "text": "¡Brillo, hidratación y dulzura en cada aplicación! 💖"
-      },
-      {
-        "type": "heading",
-        "text": "🔥 ¡Aprovecha Nuestra Oferta Especial! 🔥"
-      },
-      {
-        "type": "p",
-        "text": "¡Llévate tu Brillo Lip Gloss Bear Charm por tan solo $15.000 por unidad y disfruta de un increíble 25% de descuento por tiempo limitado! No dejes pasar esta oportunidad de darle a tus labios el cuidado y el estilo que se merecen a un precio irresistible."
-      },
-      {
-        "type": "heading",
-        "text": "💖 ¿Por Qué Te Encantará Nuestro Brillo Lip Gloss Bear Charm? 💖"
-      },
-      {
-        "type": "p",
-        "text": "Nuestro Brillo Lip Gloss Bear Charm está diseñado para brindarte una experiencia única y satisfactoria:"
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Brillo Espejo Instantáneo",
-        "text": "Aporta un brillo intenso y un efecto glossy inmediato que realza la belleza natural de tus labios, dándoles un aspecto radiante y sofisticado."
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación Profunda y Duradera",
-        "text": "Mantiene tus labios suaves, humectados y jugosos durante todo el día, previniendo la resequedad y manteniéndolos saludables."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌿 Fórmula Nutritiva y Cuidada",
-        "text": "Enriquecida con ingredientes de alta calidad para cuidar y proteger tus labios diariamente, brindándoles la nutrición que necesitan."
-      },
-      {
-        "type": "bullet",
-        "lead": "⏱️ Larga Duración",
-        "text": "Su brillo y color perduran por horas, manteniéndote impecable en todo momento."
-      },
-      {
-        "type": "bullet",
-        "lead": "🌬️ Aroma Delicioso",
-        "text": "Disfruta de una fragancia dulce y agradable que hará que cada aplicación sea un momento de placer."
-      },
-      {
-        "type": "bullet",
-        "lead": "🐻 Diseño Adorable y Práctico",
-        "text": "Su tierno diseño de osito y su llavero incorporado lo convierten en un accesorio tierno, práctico y perfecto para llevar siempre contigo."
-      },
-      {
-        "type": "heading",
-        "text": "🤩 Preguntas Frecuentes 🤩"
-      },
-      {
-        "type": "p",
-        "text": "¿Cuál es la frecuencia de uso recomendada? ¡Puedes aplicarlo tantas veces como desees para mantener tus labios hidratados y brillantes!"
-      },
-      {
-        "type": "p",
-        "text": "¿Es adecuado para todo tipo de piel? ¡Sí, nuestra fórmula está diseñada para ser suave y segura para todo tipo de piel!"
-      },
-      {
-        "type": "p",
-        "text": "¿Puedo usarlo sobre mi labial favorito? ¡Absolutamente! Aplícalo sobre tu labial para un acabado brillante y espectacular."
-      },
-      {
-        "type": "p",
-        "text": "¡Transforma tus labios con nuestro Brillo Lip Gloss Bear Charm y descubre el poder de la dulzura y el brillo en un solo producto! 💖"
-      }
-    ]
-  },
-  {
-    "id": 66,
-    "name": "Brillo Labial Gloss Hidratante",
-    "price": 5900,
-    "category": "Maquillaje",
-    "image": "images/real/66.jpg",
-    "slug": 66,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Brillo irresistible para unos labios que enamoran"
-      },
-      {
-        "type": "p",
-        "text": "Consigue una sonrisa radiante y cautivadora con el nuevo Brillo Labial Gloss Hidratante Kiss Me de Camilove. Diseñado para transformar el aspecto de tus labios desde la primera aplicación, este gloss combina un brillo deslumbrante con una nutrición profunda. Deja tus labios suaves, totalmente humectados y con un volumen natural lleno de vida, sin dejar sensación pegajosa."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu piel:"
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Hidratación Profunda",
-        "text": "Nutre y suaviza los labios intensamente, evitando la resequedad y el agrietamiento."
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Brillo Intenso y Radiante",
-        "text": "Aporta un acabado luminoso con destellos irresistibles que destacan la belleza de tu sonrisa."
-      },
-      {
-        "type": "bullet",
-        "lead": "👄 Efecto Voluminizador",
-        "text": "Aumenta visualmente la plenitud de tus labios, dejándolos lucir más carnosos y definidos."
-      },
-      {
-        "type": "bullet",
-        "lead": "🪶 Fórmula Ligera y Cómoda",
-        "text": "Textura suave y no pegajosa que garantiza un confort prolongado a lo largo del día."
-      },
-      {
-        "type": "bullet",
-        "lead": "💄 Uso Versátil Diario",
-        "text": "Ideal para usar solo y lograr un aspecto fresco, o sobre tu labial favorito para añadir un toque deslumbrante de volumen."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Agentes Humectantes y Nutritivos",
-        "text": "Complejo hidratante que sella la humedad y protege la delicada piel de los labios."
-      },
-      {
-        "type": "bullet",
-        "lead": "Micro-pigmentos Reflectantes",
-        "text": "Partículas de brillo fino que captan la luz para crear un efecto de volumen inmediato."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Prepara",
-        "text": "Asegúrate de que los labios estén limpios."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Desliza el aplicador suavemente comenzando desde el centro del labio superior hacia los bordes, y luego repite en el labio inferior."
-      },
-      {
-        "type": "bullet",
-        "lead": "Personaliza",
-        "text": "Úsalo directamente sobre la piel desnuda o aplícalo como capa final sobre tu labial preferido para potenciar su color y brillo."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Textura ultraligera y confortable."
-      },
-      {
-        "type": "heading",
-        "text": "Sensación no pegajosa y de larga duración."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para todo tipo de piel."
-      },
-      {
-        "type": "heading",
-        "text": "Ideal para resaltar la belleza natural todos los días."
-      }
-    ]
+    ],
+    "oldPrice": 13000,
+    "bw": true
   },
   {
     "id": 68,
     "name": "Peluches Animados con Luces y Sonido",
-    "price": 14900,
+    "price": 10900,
     "category": "Niños",
     "image": "images/real/68.jpg",
     "slug": 68,
@@ -6056,285 +2888,14 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "Fomenta la interactividad y el juego afectivo."
       }
-    ]
-  },
-  {
-    "id": 70,
-    "name": "Tónico Anticaída Hair Growth Tonic (Hombre)",
-    "price": 15900,
-    "category": "Cabello",
-    "image": "images/real/70.jpg",
-    "slug": 70,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Más fuerza, más confianza",
-        "text": "Fortalece, estimula y revitaliza tu cabello"
-      },
-      {
-        "type": "p",
-        "text": "Recupera el grosor, la densidad y la vitalidad de tu cabello con el Tónico Anticaída Para Hombre de Camilove / Pei Mei. Formulado especialmente para responder a las necesidades del cuero cabelludo masculino, este tratamiento intensivo actúa directamente en la raíz para frenar la pérdida de cabello y activar el crecimiento de nuevas hebras. Su innovador formato en roll-on facilita una aplicación precisa, limpia y masajeante que estimula la microcirculación al instante."
-      },
-      {
-        "type": "heading",
-        "text": "✨ Beneficios clave para tu piel y cabello:"
-      },
-      {
-        "type": "bullet",
-        "lead": "🌱 Estimula el Crecimiento",
-        "text": "Activa los folículos capilares adormecidos y promueve el nacimiento de cabello nuevo y fuerte."
-      },
-      {
-        "type": "bullet",
-        "lead": "🛡️ Reduce la Caída",
-        "text": "Fortalece la raíz desde la primera aplicación, disminuyendo visiblemente la pérdida diaria."
-      },
-      {
-        "type": "bullet",
-        "lead": "💧 Nutre y Fortalece",
-        "text": "Aporta nutrientes esenciales que engrosan la fibra capilar, haciéndola más resistente ante el quiebre."
-      },
-      {
-        "type": "bullet",
-        "lead": "✨ Mejora la Salud Capilar",
-        "text": "Revitaliza el cuero cabelludo, elimina el aspecto debilitado y devuelve un brillo natural y saludable."
-      },
-      {
-        "type": "heading",
-        "text": "🧪 Ingredientes Clave:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Extractos Botánicos de Origen Natural",
-        "text": "Ingredientes seleccionados libre de parabenos que nutren el folículo capilar sin irritar la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Complejo Revitalizante Intensivo",
-        "text": "Activos concentrados diseñados para restaurar la fuerza y densidad del cabello masculino."
-      },
-      {
-        "type": "heading",
-        "text": "🧘‍♀️ Modo de uso:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Prepara",
-        "text": "Lave o limpie el cuero cabelludo y asegúrese de que la zona a tratar esté seca o ligeramente húmeda."
-      },
-      {
-        "type": "bullet",
-        "lead": "Aplica",
-        "text": "Desliza el aplicador roll-on directamente sobre las áreas donde desees estimular el crecimiento o frenar la caída."
-      },
-      {
-        "type": "bullet",
-        "lead": "Masajea",
-        "text": "Realiza un suave masaje circular con las yemas de los dedos para favorecer la absorción completa del producto. Utilízalo diariamente para obtener mejores resultados."
-      },
-      {
-        "type": "heading",
-        "text": "🍃 Propiedades de la fórmula:"
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula natural sin parabenos."
-      },
-      {
-        "type": "heading",
-        "text": "Aplicación práctica y limpia en formato roll-on."
-      },
-      {
-        "type": "heading",
-        "text": "Apto para uso diario y seguro."
-      },
-      {
-        "type": "p",
-        "text": "Ideal para todo tipo de cabello masculino, especialmente delgado o con tendencia a la caída."
-      }
-    ]
-  },
-  {
-    "id": 71,
-    "name": "Kit Masculino Limpieza Total",
-    "price": 22900,
-    "category": "Piel",
-    "image": "images/real/71.jpg",
-    "slug": 71,
-    "description": [
-      {
-        "type": "bullet",
-        "lead": "Texto aimplementar",
-        "text": "Libera Tu Mejor Versión con el Kit de Limpieza Total para Hombres de Camilove"
-      },
-      {
-        "type": "heading",
-        "text": "Piel limpia, fresca y saludable todos los días."
-      },
-      {
-        "type": "heading",
-        "text": "Detalles del Kit"
-      },
-      {
-        "type": "heading",
-        "text": "GEL LIMPIADOR"
-      },
-      {
-        "type": "p",
-        "text": "Con extracto de roca volcánica que limpia profundamente los poros, elimina impurezas y deja la piel fresca y lista para enfrentar el día."
-      },
-      {
-        "type": "heading",
-        "text": "Limpia, Purifica, Refresca."
-      },
-      {
-        "type": "heading",
-        "text": "GEL CONTROL DE GRASA"
-      },
-      {
-        "type": "p",
-        "text": "Controla el exceso de grasa, reduce el brillo y ayuda a mantener la piel hidratada, suave y sin imperfecciones."
-      },
-      {
-        "type": "heading",
-        "text": "Matifica, Equilibra, Hidrata."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "LIMPIEZA PROFUNDA",
-        "text": "Elimina impurezas, exceso de grasa y suciedad acumulada durante el día."
-      },
-      {
-        "type": "bullet",
-        "lead": "PIEL FRESCA Y REVITALIZADA",
-        "text": "Deja una sensación de frescura y energía inmediata."
-      },
-      {
-        "type": "bullet",
-        "lead": "CONTROL DEL BRILLO Y GRASA",
-        "text": "Ayuda a equilibrar la producción de grasa y reduce el brillo facial."
-      },
-      {
-        "type": "bullet",
-        "lead": "HIDRATACIÓN Y CONFORT",
-        "text": "Hidrata y suaviza la piel sin dejar sensación grasosa."
-      },
-      {
-        "type": "bullet",
-        "lead": "FÓRMULA EFECTIVA",
-        "text": "Desarrollado especialmente para la piel masculina, resistente y de uso diario."
-      },
-      {
-        "type": "heading",
-        "text": "USO:"
-      },
-      {
-        "type": "heading",
-        "text": "Para todo tipo de piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Uso diario",
-        "text": "Mañana y noche."
-      },
-      {
-        "type": "heading",
-        "text": "Fórmulas efectivas."
-      },
-      {
-        "type": "heading",
-        "text": "Sensación de frescura."
-      },
-      {
-        "type": "heading",
-        "text": "Resultados visibles."
-      }
-    ]
-  },
-  {
-    "id": 72,
-    "name": "Shampoo Bamboo Charcoal & Peppermint (Hombre)",
-    "price": 19900,
-    "oldPrice": 23500,
-    "category": "Cabello",
-    "image": "images/real/72.jpg",
-    "slug": 72,
-    "description": [
-      {
-        "type": "heading",
-        "text": "¿Cabello Graso? Descubre el Secreto de la Menta y el Carbón Activado"
-      },
-      {
-        "type": "p",
-        "text": "Dile adiós a la sensación de pesadez y al brillo no deseado. Nuestro Shampoo de Carbón de Bambú y Menta es la solución definitiva para los hombres que buscan una limpieza profunda y un frescor duradero."
-      },
-      {
-        "type": "heading",
-        "text": "Fórmula Avanzada de Limpieza Profunda"
-      },
-      {
-        "type": "p",
-        "text": "Aprovecha el poder desintoxicante del carbón de bambú y la frescura revitalizante de la menta. Nuestra fórmula única penetra profundamente para eliminar la grasa, la suciedad y las impurezas, dejando tu cabello ligero, limpio y lleno de vida."
-      },
-      {
-        "type": "heading",
-        "text": "Principales Beneficios:"
-      },
-      {
-        "type": "bullet",
-        "lead": "Desintoxicación del Cuero Cabelludo",
-        "text": "El carbón de bambú actúa como un imán para eliminar las impurezas y el exceso de sebo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Frescura Revitalizante",
-        "text": "La menta proporciona una sensación refrescante e instantánea, energizando tu cuero cabelludo."
-      },
-      {
-        "type": "bullet",
-        "lead": "Adiós al Exceso de Grasa",
-        "text": "Regula la producción de grasa para un cabello con aspecto mate y sin brillos indeseados."
-      },
-      {
-        "type": "bullet",
-        "lead": "Cuero Cabelludo Saludable",
-        "text": "Combate la caspa y mantiene el cuero cabelludo equilibrado y libre de picores."
-      },
-      {
-        "type": "bullet",
-        "lead": "Resultados Invisibles",
-        "text": "Una fórmula suave pero potente, perfecta para el uso diario y para todo tipo de cabello, especialmente el graso."
-      },
-      {
-        "type": "heading",
-        "text": "Ingredientes Naturales, Resultados Reales"
-      },
-      {
-        "type": "p",
-        "text": "Nuestra fórmula es suave, no testada en animales y está elaborada con ingredientes naturales. Experimenta la diferencia de un cabello verdaderamente limpio y saludable."
-      },
-      {
-        "type": "heading",
-        "text": "¡Cuida tu Cabello, Refleja tu Mejor Versión!"
-      },
-      {
-        "type": "p",
-        "text": "No esperes más para transformar tu rutina de cuidado capilar. [Botón de llamada a la acción: \"¡Comprar Ahora!\"]"
-      },
-      {
-        "type": "p",
-        "text": "Este texto utiliza un lenguaje persuasivo que destaca los beneficios y las características clave del producto, al tiempo que aborda los puntos de dolor comunes del cabello graso. También incluye llamadas a la acción claras para incentivar la compra."
-      }
-    ]
+    ],
+    "oldPrice": 12000,
+    "bw": true
   },
   {
     "id": 73,
     "name": "Kit Azul Ácido Hialurónico Bioaqua (2 uds)",
-    "price": 29990,
+    "price": 39900,
     "oldPrice": 50000,
     "category": "Piel",
     "image": "images/real/73.jpg",
@@ -7714,4 +4275,748 @@ window.CAMILOVE_PRODUCTS = [
       }
     ]
   },
+  {
+    "id": 95,
+    "name": "Set X3 Truly: Rutina Completa Después del Afeitado",
+    "price": 39900,
+    "oldPrice": 45000,
+    "bw": true,
+    "category": "Cuerpo",
+    "image": "images/real/95.jpg",
+    "slug": 95,
+    "description": [
+      {
+        "type": "p",
+        "text": "Este set combina lo mejor de Truly para brindarte una experiencia de cuidado completa antes, durante y después del rasurado: piel suave, radiante y saludable en 3 pasos."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios del set"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación intensa",
+        "text": "Aporta humedad profunda y mantiene la piel suave, fresca y luminosa todo el día."
+      },
+      {
+        "type": "bullet",
+        "lead": "Repara y calma",
+        "text": "Ayuda a calmar la irritación, reduce el enrojecimiento y favorece la regeneración de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Piel más suave y uniforme",
+        "text": "Mejora la textura de la piel, dejándola más tersa, suave y uniforme."
+      },
+      {
+        "type": "bullet",
+        "lead": "Antiarrugas y antiedad",
+        "text": "Ayuda a atenuar líneas de expresión y mejorar la firmeza y elasticidad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aroma irresistible",
+        "text": "Fragancias delicadas y duraderas que te acompañan todo el día."
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué incluye tu set?"
+      },
+      {
+        "type": "p",
+        "text": "• After Shave Serum Unicorn Fruit (90 ml)"
+      },
+      {
+        "type": "p",
+        "text": "• After Shave Oil Baby Smell (50 ml)"
+      },
+      {
+        "type": "p",
+        "text": "• Luxury Shave Butter Soft Serve (120 ml)"
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Rutina de cuidado después del rasurado"
+      },
+      {
+        "type": "p",
+        "text": "• Piel sensible o con irritación"
+      },
+      {
+        "type": "p",
+        "text": "• Regalo especial"
+      },
+      {
+        "type": "p",
+        "text": "Fórmulas veganas, sin parabenos ni sulfatos, aptas para todo tipo de piel."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Minikit Ácido Salicílico Bioaqua",
+    "price": 22900,
+    "oldPrice": 25000,
+    "bw": true,
+    "category": "Piel",
+    "image": "images/real/96.jpg",
+    "slug": 96,
+    "description": [
+      {
+        "type": "p",
+        "text": "Rutina facial completa que purifica, controla el exceso de grasa y ayuda a prevenir imperfecciones, en un tamaño práctico."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Reduce el acné",
+        "text": "Ayuda a disminuir la aparición de acné y granitos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Controla la grasa",
+        "text": "Regula el exceso de brillo para una piel más mate."
+      },
+      {
+        "type": "bullet",
+        "lead": "Limpia y desobstruye los poros",
+        "text": "Limpieza profunda de impurezas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Calma y equilibra",
+        "text": "Deja la piel más limpia, equilibrada y saludable."
+      },
+      {
+        "type": "heading",
+        "text": "Incluye"
+      },
+      {
+        "type": "p",
+        "text": "• Limpiador facial espumoso"
+      },
+      {
+        "type": "p",
+        "text": "• Tónico purificante"
+      },
+      {
+        "type": "p",
+        "text": "• Emulsión controladora de grasa"
+      },
+      {
+        "type": "p",
+        "text": "• Tratamiento antiacné (gotero)"
+      },
+      {
+        "type": "p",
+        "text": "• Crema antiacné"
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel mixta, grasa o con tendencia al acné"
+      },
+      {
+        "type": "p",
+        "text": "• Rutina de control de grasa"
+      },
+      {
+        "type": "p",
+        "text": "• Viajes"
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Máscara de Pestañas Miss Betty",
+    "price": 10000,
+    "category": "Maquillaje",
+    "image": "images/real/97.jpg",
+    "slug": 97,
+    "description": [
+      {
+        "type": "p",
+        "text": "Volumen, longitud y una mirada deslumbrante con la Máscara de Pestañas Miss Betty. Pestañas que enamoran."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Mayor volumen",
+        "text": "Pestañas más abundantes y definidas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Más longitud",
+        "text": "Ayuda a alargar visiblemente cada pestaña."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula waterproof",
+        "text": "Resiste el agua, el sudor y la humedad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Cepillo de silicona",
+        "text": "Separa y define sin grumos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Mirada más intensa",
+        "text": "Realza la expresión de tus ojos."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Pestañas cortas o finas"
+      },
+      {
+        "type": "p",
+        "text": "• Pestañas sin volumen"
+      },
+      {
+        "type": "p",
+        "text": "• Uso diario, todo tipo de ojos"
+      },
+      {
+        "type": "p",
+        "text": "Fórmula de larga duración que no se corre fácilmente."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Kit Skincare Facial Hidratante de Arándanos Bioaqua",
+    "price": 26900,
+    "oldPrice": 30000,
+    "bw": true,
+    "category": "Piel",
+    "image": "images/real/98.jpg",
+    "slug": 98,
+    "description": [
+      {
+        "type": "p",
+        "text": "Fórmula enriquecida con extracto natural de arándanos, ideal para hidratar profundamente, fortalecer la barrera cutánea y devolverle a tu piel su frescura, suavidad y luminosidad natural."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación profunda",
+        "text": "El extracto de arándano aporta humedad intensa y duradera."
+      },
+      {
+        "type": "bullet",
+        "lead": "Antioxidante natural",
+        "text": "Protege la piel del daño ambiental y del envejecimiento prematuro."
+      },
+      {
+        "type": "bullet",
+        "lead": "Piel más suave y luminosa",
+        "text": "Mejora la textura de la piel, dejándola radiante y saludable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fortalece la barrera cutánea",
+        "text": "Ayuda a mantener la piel protegida, fuerte y equilibrada."
+      },
+      {
+        "type": "bullet",
+        "lead": "Para todo tipo de piel",
+        "text": "Fórmula suave que cuida incluso las pieles más sensibles."
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué incluye tu kit?"
+      },
+      {
+        "type": "p",
+        "text": "• Limpiador facial de arándanos (120 ml)"
+      },
+      {
+        "type": "p",
+        "text": "• Sérum facial de arándanos (30 ml)"
+      },
+      {
+        "type": "p",
+        "text": "• Crema facial de arándanos (50 g)"
+      },
+      {
+        "type": "p",
+        "text": "• Contorno de ojos de arándanos (20 g)"
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Piel seca o deshidratada"
+      },
+      {
+        "type": "p",
+        "text": "• Rutina completa de cuidado facial"
+      },
+      {
+        "type": "p",
+        "text": "• Regalo"
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Kit Polipéptidos Antiedad de Perilla Bioaqua",
+    "price": 22900,
+    "oldPrice": 25000,
+    "bw": true,
+    "category": "Piel",
+    "image": "images/real/99.jpg",
+    "slug": 99,
+    "description": [
+      {
+        "type": "p",
+        "text": "Rutina completa para una piel más joven, firme y radiante: jabón facial, crema hidratante y sérum facial con extracto de perilla."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Reduce líneas de expresión",
+        "text": "Mejora la apariencia de arrugas y signos de edad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aporta firmeza y elasticidad",
+        "text": "Ayuda a mantener la piel más firme y tonificada."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata y nutre profundamente",
+        "text": "Deja la piel suave, luminosa y saludable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fortalece la barrera cutánea",
+        "text": "El extracto de perilla ayuda a proteger y calmar la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Mejora la textura y el tono",
+        "text": "Piel más uniforme, radiante y rejuvenecida."
+      },
+      {
+        "type": "heading",
+        "text": "Incluye"
+      },
+      {
+        "type": "p",
+        "text": "• Jabón facial: limpia suavemente y deja la piel fresca e hidratada"
+      },
+      {
+        "type": "p",
+        "text": "• Crema hidratante: nutre y ayuda a mantener la elasticidad"
+      },
+      {
+        "type": "p",
+        "text": "• Sérum facial: ayuda a mejorar líneas de expresión y aporta luminosidad"
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Líneas de expresión"
+      },
+      {
+        "type": "p",
+        "text": "• Pérdida de firmeza"
+      },
+      {
+        "type": "p",
+        "text": "• Piel madura, seca o deshidratada"
+      },
+      {
+        "type": "p",
+        "text": "Fórmula con ingredientes naturales, apta para todo tipo de piel y no testeada en animales."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Crema Cicatrizante Gel TCM Scar & Acne Mark",
+    "price": 22900,
+    "oldPrice": 25000,
+    "bw": true,
+    "category": "Piel",
+    "image": "images/real/100.jpg",
+    "slug": 100,
+    "description": [
+      {
+        "type": "p",
+        "text": "Ayuda a disminuir cicatrices de heridas, quemaduras, acné y estrías. Fórmula avanzada que regenera, repara y mejora visiblemente la apariencia de la piel desde las capas más profundas."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Disminuye cicatrices",
+        "text": "Mejora la apariencia de cicatrices causadas por heridas, acné y quemaduras."
+      },
+      {
+        "type": "bullet",
+        "lead": "Regenera y repara",
+        "text": "Acelera la regeneración celular y favorece la reparación profunda de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata y nutre",
+        "text": "Hidrata intensamente y deja la piel suave y luminosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Protege y fortalece",
+        "text": "Fortalece la barrera cutánea y protege contra agresiones externas."
+      },
+      {
+        "type": "heading",
+        "text": "Modo de uso"
+      },
+      {
+        "type": "p",
+        "text": "1. Limpia bien la zona a tratar."
+      },
+      {
+        "type": "p",
+        "text": "2. Aplica una pequeña cantidad de crema y masajea suavemente."
+      },
+      {
+        "type": "p",
+        "text": "3. Úsala 2 veces al día, mañana y noche, para mejores resultados."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 30 g. Apta para todo tipo de piel."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Bálsamo Labial Fresa Bioaqua",
+    "price": 5000,
+    "category": "Maquillaje",
+    "image": "images/real/101.jpg",
+    "slug": 101,
+    "description": [
+      {
+        "type": "p",
+        "text": "Hidratación, suavidad y protección para unos labios más sanos y hermosos, con delicioso aroma a fresa."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata en profundidad",
+        "text": "Aporta humedad a los labios resecos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suaviza y repara",
+        "text": "Ayuda con labios secos o agrietados."
+      },
+      {
+        "type": "bullet",
+        "lead": "Brillo natural y saludable",
+        "text": "Deja los labios con aspecto suave y cuidado."
+      },
+      {
+        "type": "bullet",
+        "lead": "Protege contra la resequedad diaria",
+        "text": "Uso cómodo todos los días."
+      },
+      {
+        "type": "bullet",
+        "lead": "Delicioso aroma a fresa",
+        "text": "Textura ligera y no pegajosa."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 2.7 g. Práctico para llevar siempre contigo."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Agua Micelar Desmaquilladora Bioaqua 120ml",
+    "price": 6000,
+    "category": "Piel",
+    "image": "images/real/102.jpg",
+    "slug": 102,
+    "description": [
+      {
+        "type": "p",
+        "text": "Limpia, desmaquilla e hidrata. Fórmula suave con aminoácidos que cuidan y respetan tu piel."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Limpieza profunda",
+        "text": "Elimina maquillaje, impurezas y exceso de grasa sin resecar."
+      },
+      {
+        "type": "bullet",
+        "lead": "Fórmula suave con aminoácidos",
+        "text": "Limpieza delicada que respeta la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidratación y frescura",
+        "text": "Deja la piel limpia, fresca y con sensación de confort."
+      },
+      {
+        "type": "bullet",
+        "lead": "Para todo tipo de piel",
+        "text": "Ideal para piel sensible, seca, mixta o grasa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Sin enjuague",
+        "text": "Práctica y rápida, perfecta para tu rutina diaria."
+      },
+      {
+        "type": "heading",
+        "text": "Modo de uso"
+      },
+      {
+        "type": "p",
+        "text": "1. Empapa un disco de algodón con el agua micelar."
+      },
+      {
+        "type": "p",
+        "text": "2. Pásalo suavemente por rostro, ojos y labios."
+      },
+      {
+        "type": "p",
+        "text": "3. Retira todo rastro de maquillaje sin necesidad de frotar."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 120 ml. Libre de alcohol, pH balanceado y sin parabenos."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Agua de Rosas Camilove 120ml - Tónico Facial Natural",
+    "price": 10900,
+    "oldPrice": 12000,
+    "bw": true,
+    "category": "Piel",
+    "image": "images/real/103.jpg",
+    "slug": 103,
+    "description": [
+      {
+        "type": "p",
+        "text": "Refresca, tonifica y revitaliza tu piel con el poder natural de las rosas. Tónico facial 100% natural y purificante."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Tonifica y refresca",
+        "text": "Deja la piel fresca y revitalizada."
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata y suaviza",
+        "text": "Aporta suavidad a tu piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ayuda a calmar",
+        "text": "Alivia irritaciones y rojeces."
+      },
+      {
+        "type": "bullet",
+        "lead": "Equilibra el pH natural",
+        "text": "Mantiene el equilibrio de la piel."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aporta luminosidad",
+        "text": "Una apariencia más saludable."
+      },
+      {
+        "type": "heading",
+        "text": "Ideal para"
+      },
+      {
+        "type": "p",
+        "text": "• Usar como tónico facial"
+      },
+      {
+        "type": "p",
+        "text": "• Fijar el maquillaje"
+      },
+      {
+        "type": "p",
+        "text": "• Refrescar la piel en el día"
+      },
+      {
+        "type": "p",
+        "text": "• Calmar después del sol"
+      },
+      {
+        "type": "p",
+        "text": "• Todo tipo de piel"
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 120 ml."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Aceite Después del Afeitado Truly Soft Serve Vainilla",
+    "price": 19900,
+    "oldPrice": 22000,
+    "bw": true,
+    "category": "Cuerpo",
+    "image": "images/real/104.jpg",
+    "slug": 104,
+    "description": [
+      {
+        "type": "p",
+        "text": "Aceite especial para después del afeitado de la zona íntima. Calma, protege y ayuda a unificar el tono de la piel, con delicioso aroma a vainilla."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Calma e hidrata",
+        "text": "Alivia la irritación y previene la resequedad después del afeitado."
+      },
+      {
+        "type": "bullet",
+        "lead": "Despigmenta y unifica",
+        "text": "Ayuda a emparejar y mejorar el tono de la piel de la zona."
+      },
+      {
+        "type": "bullet",
+        "lead": "Protege y fortalece",
+        "text": "Forma una barrera que protege la piel de agresiones externas."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suavidad y confort",
+        "text": "Deja la piel sedosa, fresca y sin sensación grasa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Aroma delicioso",
+        "text": "Fragancia envolvente a vainilla, dulce y cálida."
+      },
+      {
+        "type": "heading",
+        "text": "¿Cómo usarlo?"
+      },
+      {
+        "type": "p",
+        "text": "1. Aplica unas gotas sobre la piel limpia y seca después del afeitado."
+      },
+      {
+        "type": "p",
+        "text": "2. Masajea suavemente hasta su completa absorción."
+      },
+      {
+        "type": "p",
+        "text": "3. Úsalo diariamente para mejores resultados."
+      },
+      {
+        "type": "p",
+        "text": "Ingredientes clave: vainilla, péptidos, ácido hialurónico y vitamina E. Vegano y limpio. Apto para todo tipo de piel."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  }
 ];
+
+// Black Weekend: 27 al 29 de noviembre de 2026 (hora Colombia). Fuera de esas fechas los precios vuelven al valor normal.
+(function () {
+  var s = new Date("2026-11-27T00:00:00-05:00"), e = new Date("2026-11-29T23:59:59-05:00"), n = new Date();
+  var active = n >= s && n <= e;
+  window.CAMILOVE_BW = { start: s, end: e, active: active };
+  if (!active) {
+    window.CAMILOVE_PRODUCTS.forEach(function (p) { if (p.bw) { p.price = p.oldPrice; delete p.oldPrice; } });
+  }
+})();
