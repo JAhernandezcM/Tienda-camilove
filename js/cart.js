@@ -29,6 +29,8 @@
   function addToCart(id, qty) {
     id = Number(id);
     qty = qty || 1;
+    var prod = getProductById(id);
+    if (!prod || prod.soldOut) return;
     var cart = getCart();
     var item = cart.find(function (i) { return i.id === id; });
     if (item) {

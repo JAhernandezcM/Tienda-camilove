@@ -759,116 +759,8 @@ window.CAMILOVE_PRODUCTS = [
       }
     ],
     "oldPrice": 44000,
-    "bw": true
-  },
-  {
-    "id": 10,
-    "name": "Kit Mini de Cuidado Facial (Viajero)",
-    "price": 22900,
-    "category": "Piel",
-    "image": "images/real/10.jpg",
-    "slug": 10,
-    "description": [
-      {
-        "type": "heading",
-        "text": "Tu Rutina de Belleza, Siempre Contigo"
-      },
-      {
-        "type": "p",
-        "text": "Lleva tu cuidado facial al siguiente nivel sin importar a dónde vayas. Diseñado especialmente para quienes no se detienen, este kit viajero combina la eficacia del ácido salicílico con extractos naturales para mantener tu rostro fresco, equilibrado y libre de imperfecciones en todo momento. Perfectamente empacado en un estuche portátil, es el aliado ideal para tu bolso, tus viajes o para comenzar una nueva rutina."
-      },
-      {
-        "type": "heading",
-        "text": "Beneficios Principales"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpia y purifica profundamente",
-        "text": "Remueve eficazmente las impurezas y el exceso de grasa atrapado en los poros sin resecar la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Hidrata y nutre al instante",
-        "text": "Devuelve la humedad natural del rostro, mejorando notablemente su textura y suavidad."
-      },
-      {
-        "type": "bullet",
-        "lead": "Calma y equilibra",
-        "text": "Formulado con ingredientes botánicos que reducen rojeces, calmando la piel irritada."
-      },
-      {
-        "type": "bullet",
-        "lead": "Protección activa",
-        "text": "Refuerza la barrera cutánea frente a la contaminación y el estrés ambiental diario."
-      },
-      {
-        "type": "heading",
-        "text": "¿Qué Incluye el Kit?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Limpiador Facial (20g)",
-        "text": "Remueve la suciedad y deja el rostro fresco."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tónico Facial (20ml)",
-        "text": "Equilibra el pH y prepara la piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Suero Anti-Acné (15ml)",
-        "text": "Trata y previene brotes directamente en el poro."
-      },
-      {
-        "type": "bullet",
-        "lead": "Crema Facial (15g)",
-        "text": "Sella la hidratación sin dejar sensación grasosa."
-      },
-      {
-        "type": "bullet",
-        "lead": "Estuche Transparente de Viaje",
-        "text": "Práctico, resistente y listo para llevar."
-      },
-      {
-        "type": "heading",
-        "text": "¿Por Qué Elegir Este Kit?"
-      },
-      {
-        "type": "bullet",
-        "lead": "Fórmula Altamente Efectiva",
-        "text": "Diseñada con estándares de cuidado profesional."
-      },
-      {
-        "type": "bullet",
-        "lead": "Ingredientes Naturales",
-        "text": "Cuidado respetuoso con tu piel."
-      },
-      {
-        "type": "bullet",
-        "lead": "Tamaño Ultra Práctico",
-        "text": "Aprobado para equipaje de mano y uso diario fuera de casa."
-      },
-      {
-        "type": "bullet",
-        "lead": "Apto para Todo Tipo de Piel",
-        "text": "Especialmente recomendado para pieles mixtas o con tendencia a imperfecciones."
-      },
-      {
-        "type": "heading",
-        "text": "Oferta Exclusiva"
-      },
-      {
-        "type": "heading",
-        "text": "(Precio especial disponible solo por este mes)"
-      },
-      {
-        "type": "p",
-        "text": "¡Lleva tu rutina a todos lados y luce una piel sana y radiante todos los días!"
-      }
-    ],
-    "oldPrice": 25000,
-    "bw": true
+    "bw": true,
+    "soldOut": true
   },
   {
     "id": 11,
@@ -4442,7 +4334,8 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
       }
-    ]
+    ],
+    "soldOut": true
   },
   {
     "id": 97,
