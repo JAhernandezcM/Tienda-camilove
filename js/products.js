@@ -5011,9 +5011,9 @@ window.CAMILOVE_PRODUCTS = [
   }
 ];
 
-// Black Weekend: 27 al 29 de noviembre de 2026 (hora Colombia). Fuera de esas fechas los precios vuelven al valor normal.
+// Black Weekend (27-29 nov) y Cyber Monday (30 nov 2026, hora Colombia). Fuera de esas fechas los precios vuelven al valor normal.
 (function () {
-  var s = new Date("2026-11-27T00:00:00-05:00"), e = new Date("2026-11-29T23:59:59-05:00"), n = new Date();
+  var s = new Date("2026-11-27T00:00:00-05:00"), e = new Date("2026-11-30T23:59:59-05:00"), n = new Date();
   var active = n >= s && n <= e;
   window.CAMILOVE_BW = { start: s, end: e, active: active };
   if (!active) {
