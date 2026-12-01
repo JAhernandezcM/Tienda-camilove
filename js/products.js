@@ -3,7 +3,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 2,
     "name": "Kit de Lujo Vitamina C - Edición Especial",
-    "price": 49900,
+    "price": 45000,
     "category": "Piel",
     "image": "images/real/2.jpg",
     "slug": 2,
@@ -67,9 +67,7 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "⚠️ ¡Atención! Promoción válida solo por este mes o hasta agotar existencias. Quedan pocas unidades disponibles."
       }
-    ],
-    "oldPrice": 55000,
-    "bw": true
+    ]
   },
   {
     "id": 4,
@@ -170,7 +168,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 5,
     "name": "Kit Flor de Cerezos",
-    "price": 35900,
+    "price": 28000,
     "category": "Piel",
     "image": "images/real/5.jpg",
     "slug": 5,
@@ -272,8 +270,7 @@ window.CAMILOVE_PRODUCTS = [
         "text": "¡Haz que tu piel florezca todos los días! Pide tu kit hoy mismo y luce un rostro radiante."
       }
     ],
-    "oldPrice": 40000,
-    "bw": true
+    "oldPrice": 40000
   },
   {
     "id": 6,
@@ -1286,7 +1283,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 22,
     "name": "Crema Reafirmante Hip Up Aichun Beauty",
-    "price": 17900,
+    "price": 14000,
     "category": "Cuerpo",
     "image": "images/real/22.jpg",
     "slug": 22,
@@ -1421,8 +1418,7 @@ window.CAMILOVE_PRODUCTS = [
         "text": "¡Transforma tu silueta, reafirma tu piel y luce tu mejor versión hoy mismo!"
       }
     ],
-    "oldPrice": 20000,
-    "bw": true
+    "oldPrice": 20000
   },
   {
     "id": 23,
@@ -2680,7 +2676,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 68,
     "name": "Peluches Animados con Luces y Sonido",
-    "price": 10900,
+    "price": 8400,
     "category": "Niños",
     "image": "images/real/68.jpg",
     "slug": 68,
@@ -2781,8 +2777,7 @@ window.CAMILOVE_PRODUCTS = [
         "text": "Fomenta la interactividad y el juego afectivo."
       }
     ],
-    "oldPrice": 12000,
-    "bw": true
+    "oldPrice": 12000
   },
   {
     "id": 73,
@@ -2855,7 +2850,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 74,
     "name": "Set Protector Solar + Gel Bioaqua",
-    "price": 16000,
+    "price": 20000,
     "category": "Piel",
     "image": "images/real/74.jpg",
     "slug": 74,
@@ -3257,7 +3252,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 80,
     "name": "Suero Facial de Niacinamida Bioaqua",
-    "price": 16000,
+    "price": 15000,
     "category": "Piel",
     "image": "images/real/80.jpg",
     "slug": 80,
@@ -3324,7 +3319,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 81,
     "name": "Suero Naranja Vitamina C 30ml Bioaqua",
-    "price": 12000,
+    "price": 13000,
     "category": "Piel",
     "image": "images/real/81.jpg",
     "slug": 81,
@@ -3391,7 +3386,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 82,
     "name": "Jabón Espuma Cepillo 100ml Baby Powder (4 uds)",
-    "price": 18000,
+    "price": 15000,
     "category": "Piel",
     "image": "images/real/82.jpg",
     "slug": 82,
@@ -3458,7 +3453,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 83,
     "name": "Jabón Espuma Strawberry 120ml Iman of Noble (2 uds)",
-    "price": 18000,
+    "price": 15000,
     "category": "Piel",
     "image": "images/real/83.jpg",
     "slug": 83,
@@ -3592,7 +3587,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 85,
     "name": "Contorno Ojos Ácido Hialurónico Bioaqua (3 uds)",
-    "price": 8000,
+    "price": 13000,
     "category": "Piel",
     "image": "images/real/85.jpg",
     "slug": 85,
@@ -4170,9 +4165,8 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 95,
     "name": "Set X3 Truly: Rutina Completa Después del Afeitado",
-    "price": 39900,
+    "price": 31500,
     "oldPrice": 45000,
-    "bw": true,
     "category": "Cuerpo",
     "image": "images/real/95.jpg",
     "slug": 95,
@@ -4577,9 +4571,8 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 100,
     "name": "Crema Cicatrizante Gel TCM Scar & Acne Mark",
-    "price": 22900,
+    "price": 17500,
     "oldPrice": 25000,
-    "bw": true,
     "category": "Piel",
     "image": "images/real/100.jpg",
     "slug": 100,
@@ -4895,6 +4888,127 @@ window.CAMILOVE_PRODUCTS = [
       {
         "type": "p",
         "text": "Ingredientes clave: vainilla, péptidos, ácido hialurónico y vitamina E. Vegano y limpio. Apto para todo tipo de piel."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo antes de que se agoten!"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Crema de Manos Durazno Bioaqua",
+    "price": 6000,
+    "category": "Cuerpo",
+    "image": "images/real/105.jpg",
+    "slug": 105,
+    "description": [
+      {
+        "type": "p",
+        "text": "Crema para manos de durazno (Honey Peach Six Peptides) Bioaqua con delicioso aroma frutal, ideal para llevar siempre contigo y mantener tus manos suaves."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata profundamente",
+        "text": "Aporta humedad inmediata a la piel de las manos."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suaviza y nutre la piel",
+        "text": "Deja una textura tersa y agradable sin sensación grasosa."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ayuda a mantener las manos protegidas",
+        "text": "Ideal para el cuidado diario frente a la resequedad."
+      },
+      {
+        "type": "bullet",
+        "lead": "Delicioso aroma a durazno",
+        "text": "Fragancia suave y fresca en cada aplicación."
+      },
+      {
+        "type": "p",
+        "text": "¡Haz tu pedido hoy mismo!"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Crema de Manos Strawberry Cake Bioaqua",
+    "price": 10000,
+    "category": "Cuerpo",
+    "image": "images/real/106.jpg",
+    "slug": 106,
+    "description": [
+      {
+        "type": "p",
+        "text": "Crema nutritiva para manos Strawberry Cake Bioaqua (80 g) con extractos naturales y delicioso aroma a fresa."
+      },
+      {
+        "type": "heading",
+        "text": "Beneficios"
+      },
+      {
+        "type": "bullet",
+        "lead": "Hidrata profundamente",
+        "text": "Aporta hidratación duradera para manos suaves."
+      },
+      {
+        "type": "bullet",
+        "lead": "Suaviza y nutre la piel",
+        "text": "Deja la piel tersa, protegida y confortable."
+      },
+      {
+        "type": "bullet",
+        "lead": "Ayuda a reparar la resequedad",
+        "text": "Ideal para manos secas o expuestas al clima."
+      },
+      {
+        "type": "bullet",
+        "lead": "Delicioso aroma a fresa",
+        "text": "Fragancia dulce y agradable."
+      },
+      {
+        "type": "p",
+        "text": "Contenido: 80 g. ¡Haz tu pedido hoy mismo!"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Kit x 3 Burphrise (Perfume + Loción + Body Mist)",
+    "price": 42000,
+    "category": "Cuidado Personal",
+    "image": "images/real/107.jpg",
+    "slug": 107,
+    "description": [
+      {
+        "type": "p",
+        "text": "Un excelente regalo para Navidad: elegante set de 3 piezas Burphrise en caja de regalo, ideal para consentirte o sorprender a alguien especial."
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué incluye tu kit?"
+      },
+      {
+        "type": "bullet",
+        "lead": "Perfume Eau de Parfum",
+        "text": "Presentación de 50 ml."
+      },
+      {
+        "type": "bullet",
+        "lead": "Loción Perfumada",
+        "text": "Presentación de 88 ml."
+      },
+      {
+        "type": "bullet",
+        "lead": "Body Mist Perfumado",
+        "text": "Para refrescar y perfumar tu piel durante el día."
       },
       {
         "type": "p",
