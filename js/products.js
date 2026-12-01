@@ -1,4 +1,4 @@
-// Catálogo Camilove - Noviembre 2026
+// Catálogo Camilove - Diciembre 2026
 window.CAMILOVE_PRODUCTS = [
   {
     "id": 2,
@@ -72,7 +72,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 4,
     "name": "Kit de Arroz Rice Raw Pulp - Aclara Manchas",
-    "price": 42900,
+    "price": 48000,
     "category": "Piel",
     "image": "images/real/4.jpg",
     "slug": 4,
@@ -161,9 +161,7 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Oferta por tiempo limitado! Llévate el Kit Completo Bioaqua Rice Raw Pulp a un precio especial de lanzamiento. Consíguelo hoy por solo $44.900 COP y comienza a disfrutar de una piel visiblemente más clara, suave y radiante."
       }
-    ],
-    "oldPrice": 48000,
-    "bw": true
+    ]
   },
   {
     "id": 5,
@@ -275,7 +273,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 6,
     "name": "Kit Especial de Retinol Edición Limitada",
-    "price": 39900,
+    "price": 45000,
     "category": "Piel",
     "image": "images/real/6.jpg",
     "slug": 6,
@@ -383,14 +381,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Aprovecha hoy esta oportunidad! Oferta disponible solo por este mes. Invierte en tu piel hoy, lo agradecerás siempre."
       }
-    ],
-    "oldPrice": 45000,
-    "bw": true
+    ]
   },
   {
     "id": 7,
     "name": "Kit Facial de Rosas by Bioaqua",
-    "price": 39900,
+    "price": 45000,
     "category": "Piel",
     "image": "images/real/7.jpg",
     "slug": 7,
@@ -539,14 +535,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Pide el tuyo ahora y comienza a disfrutar de una piel radiante todos los días!"
       }
-    ],
-    "oldPrice": 45000,
-    "bw": true
+    ]
   },
   {
     "id": 8,
     "name": "Kit de Ácido Hialurónico Edición Limitada",
-    "price": 40900,
+    "price": 45000,
     "category": "Piel",
     "image": "images/real/8.jpg",
     "slug": 8,
@@ -657,14 +651,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Dale a tu piel el cuidado que se merece! Pide tu kit hoy y comienza a ver los resultados desde el primer uso."
       }
-    ],
-    "oldPrice": 45000,
-    "bw": true
+    ]
   },
   {
     "id": 9,
     "name": "Kit de Ácido Salicílico - Piel Mixta y Grasa",
-    "price": 39900,
+    "price": 55000,
     "category": "Piel",
     "image": "images/real/9.jpg",
     "slug": 9,
@@ -755,14 +747,12 @@ window.CAMILOVE_PRODUCTS = [
         "text": "¡Toma el control de tu piel hoy mismo y luce un rostro renovado, sano y radiante!"
       }
     ],
-    "oldPrice": 44000,
-    "bw": true,
     "soldOut": true
   },
   {
     "id": 11,
     "name": "Kit Viajero Vitamina C",
-    "price": 22900,
+    "price": 25000,
     "category": "Piel",
     "image": "images/real/11.jpg",
     "slug": 11,
@@ -861,14 +851,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Todo lo que tu piel necesita en un solo kit! Dale a tu rostro el cuidado luminoso que merece hoy mismo."
       }
-    ],
-    "oldPrice": 25000,
-    "bw": true
+    ]
   },
   {
     "id": 12,
     "name": "Kit Viajero Arroz Rice Raw Pulp",
-    "price": 22900,
+    "price": 25000,
     "category": "Piel",
     "image": "images/real/12.jpg",
     "slug": 12,
@@ -966,14 +954,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Lleva el cuidado natural del arroz a todas partes y dale a tu rostro la luminosidad que merece!"
       }
-    ],
-    "oldPrice": 25000,
-    "bw": true
+    ]
   },
   {
     "id": 13,
     "name": "Kit Pure Skin Antiacné",
-    "price": 27900,
+    "price": 30000,
     "category": "Piel",
     "image": "images/real/13.jpg",
     "slug": 13,
@@ -1062,14 +1048,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "¡Transforma tu piel y recupera la confianza en tu rostro hoy mismo!"
       }
-    ],
-    "oldPrice": 30000,
-    "bw": true
+    ]
   },
   {
     "id": 15,
     "name": "Protector Solar FPS 50+ (Niacinamida / Vitamina C / Hombres)",
-    "price": 14000,
+    "price": 15000,
     "category": "Piel",
     "image": "images/real/15.jpg",
     "slug": 15,
@@ -1179,14 +1163,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "¡Protege tu belleza natural todos los días con Bioaqua!"
       }
-    ],
-    "oldPrice": 15000,
-    "bw": true
+    ]
   },
   {
     "id": 18,
     "name": "Crema Aclarante Zonal",
-    "price": 15900,
+    "price": 18000,
     "category": "Piel",
     "image": "images/real/18.jpg",
     "slug": 18,
@@ -1276,9 +1258,7 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Devuélvele la frescura, el tono uniforme y la suavidad a tu piel hoy mismo!"
       }
-    ],
-    "oldPrice": 18000,
-    "bw": true
+    ]
   },
   {
     "id": 22,
@@ -1423,7 +1403,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 23,
     "name": "Aceite de Coco Natural Camilove 240ml",
-    "price": 9000,
+    "price": 10000,
     "category": "Cuerpo",
     "image": "images/real/23.jpg",
     "slug": 23,
@@ -1536,14 +1516,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Regálale a tu piel el cuidado natural que merece y luce un brillo espectacular todos los días!"
       }
-    ],
-    "oldPrice": 10000,
-    "bw": true
+    ]
   },
   {
     "id": 25,
     "name": "Aceite de Naranja 100% Puro y Natural",
-    "price": 9000,
+    "price": 10000,
     "category": "Piel",
     "image": "images/real/25.jpg",
     "slug": 25,
@@ -1637,14 +1615,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Revitaliza tu piel con la energía refrescante de la naranja y luce un resplandor radiante cada día!"
       }
-    ],
-    "oldPrice": 10000,
-    "bw": true
+    ]
   },
   {
     "id": 26,
     "name": "Aceite de Rosa Mosqueta Camilove",
-    "price": 10900,
+    "price": 12000,
     "category": "Piel",
     "image": "images/real/26.jpg",
     "slug": 26,
@@ -1738,14 +1714,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Dale a tu piel el tratamiento regenerador más completo y recupera su brillo natural!"
       }
-    ],
-    "oldPrice": 12000,
-    "bw": true
+    ]
   },
   {
     "id": 27,
     "name": "Aceite de Ricino con Vitamina E",
-    "price": 10900,
+    "price": 12000,
     "category": "Cabello",
     "image": "images/real/27.jpg",
     "slug": 27,
@@ -1859,14 +1833,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "heading",
         "text": "Belleza que Viene de la Naturaleza. Camilove, Siempre Contigo."
       }
-    ],
-    "oldPrice": 12000,
-    "bw": true
+    ]
   },
   {
     "id": 29,
     "name": "Aceite de Romero para Cabello Camilove",
-    "price": 9000,
+    "price": 10000,
     "category": "Cabello",
     "image": "images/real/29.jpg",
     "slug": 29,
@@ -1975,14 +1947,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Devuélvele la fuerza y la vitalidad a tu cabello con el poder ancestral del romero!"
       }
-    ],
-    "oldPrice": 10000,
-    "bw": true
+    ]
   },
   {
     "id": 30,
     "name": "Aceite de Chocolate Camilove",
-    "price": 9000,
+    "price": 10000,
     "category": "Piel",
     "image": "images/real/30.jpg",
     "slug": 30,
@@ -2096,14 +2066,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Siente la caricia del cacao y convierte tu rutina diaria en un momento de puro spa en casa!"
       }
-    ],
-    "oldPrice": 10000,
-    "bw": true
+    ]
   },
   {
     "id": 35,
     "name": "Parches de Colágeno Bioaqua",
-    "price": 16500,
+    "price": 18000,
     "category": "Piel",
     "image": "images/real/35.jpg",
     "slug": 35,
@@ -2201,15 +2169,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Transforma tu mirada y dale a tu piel el cuidado rejuvenecedor que merece hoy mismo!"
       }
-    ],
-    "oldPrice": 18000,
-    "bw": true
+    ]
   },
   {
     "id": 47,
     "name": "Exfoliante Facial Detox Sal Rosada Sadoer",
-    "price": 12900,
-    "oldPrice": 14000,
+    "price": 14000,
     "category": "Piel",
     "image": "images/real/47.jpg",
     "slug": 47,
@@ -2327,8 +2292,7 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "¡Detoxifica tu piel, revela tu mejor versión! Limpia, exfolia, renueva y brilla."
       }
-    ],
-    "bw": true
+    ]
   },
   {
     "id": 50,
@@ -2455,7 +2419,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 58,
     "name": "Protector Solar Retinol Bioaqua",
-    "price": 12000,
+    "price": 13000,
     "category": "Piel",
     "image": "images/real/58.jpg",
     "slug": 58,
@@ -2565,14 +2529,12 @@ window.CAMILOVE_PRODUCTS = [
         "type": "p",
         "text": "Apto para todo tipo de piel (seca, mixta, grasa, sensible o con signos de edad)."
       }
-    ],
-    "oldPrice": 13000,
-    "bw": true
+    ]
   },
   {
     "id": 59,
     "name": "Bloqueador de Arroz Bioaqua FPS 50",
-    "price": 12000,
+    "price": 13000,
     "category": "Piel",
     "image": "images/real/59.jpg",
     "slug": 59,
@@ -2669,9 +2631,7 @@ window.CAMILOVE_PRODUCTS = [
         "lead": "Ideal para uso diario",
         "text": "En casa, en la oficina, al aire libre o durante actividades deportivas."
       }
-    ],
-    "oldPrice": 13000,
-    "bw": true
+    ]
   },
   {
     "id": 68,
@@ -2782,8 +2742,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 73,
     "name": "Kit Azul Ácido Hialurónico Bioaqua (2 uds)",
-    "price": 39900,
-    "oldPrice": 50000,
+    "price": 55000,
     "category": "Piel",
     "image": "images/real/73.jpg",
     "slug": 73,
@@ -4249,9 +4208,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 96,
     "name": "Minikit Ácido Salicílico Bioaqua",
-    "price": 22900,
-    "oldPrice": 25000,
-    "bw": true,
+    "price": 25000,
     "category": "Piel",
     "image": "images/real/96.jpg",
     "slug": 96,
@@ -4401,9 +4358,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 98,
     "name": "Kit Skincare Facial Hidratante de Arándanos Bioaqua",
-    "price": 26900,
-    "oldPrice": 30000,
-    "bw": true,
+    "price": 30000,
     "category": "Piel",
     "image": "images/real/98.jpg",
     "slug": 98,
@@ -4486,9 +4441,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 99,
     "name": "Kit Polipéptidos Antiedad de Perilla Bioaqua",
-    "price": 22900,
-    "oldPrice": 25000,
-    "bw": true,
+    "price": 25000,
     "category": "Piel",
     "image": "images/real/99.jpg",
     "slug": 99,
@@ -4752,9 +4705,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 103,
     "name": "Agua de Rosas Camilove 120ml - Tónico Facial Natural",
-    "price": 10900,
-    "oldPrice": 12000,
-    "bw": true,
+    "price": 12000,
     "category": "Piel",
     "image": "images/real/103.jpg",
     "slug": 103,
@@ -4829,9 +4780,7 @@ window.CAMILOVE_PRODUCTS = [
   {
     "id": 104,
     "name": "Aceite Después del Afeitado Truly Soft Serve Vainilla",
-    "price": 19900,
-    "oldPrice": 22000,
-    "bw": true,
+    "price": 22000,
     "category": "Cuerpo",
     "image": "images/real/104.jpg",
     "slug": 104,
@@ -5017,13 +4966,3 @@ window.CAMILOVE_PRODUCTS = [
     ]
   }
 ];
-
-// Black Weekend (27-29 nov) y Cyber Monday (30 nov 2026, hora Colombia). Fuera de esas fechas los precios vuelven al valor normal.
-(function () {
-  var s = new Date("2026-11-27T00:00:00-05:00"), e = new Date("2026-11-30T23:59:59-05:00"), n = new Date();
-  var active = n >= s && n <= e;
-  window.CAMILOVE_BW = { start: s, end: e, active: active };
-  if (!active) {
-    window.CAMILOVE_PRODUCTS.forEach(function (p) { if (p.bw) { p.price = p.oldPrice; delete p.oldPrice; } });
-  }
-})();
